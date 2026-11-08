@@ -1,0 +1,296 @@
+[
+  {
+    "name": "AI Agent & RAG Architecture",
+    "name_business": "AI Workflows & RAG Document Intelligence",
+    "icon": "bot",
+    "description": "Designing autonomous multi-agent networks, vector embeddings (pgvector/Ollama), and citation-grounded RAG pipelines.",
+    "description_business": "Automating repetitive business processes and building AI-powered chat systems with verified document citations.",
+    "category": "orchestration",
+    "color": "#E10098",
+    "level": "Level Max",
+    "status": "legendary",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      }
+    ]
+  },
+  {
+    "name": "Structured Prompting & LLM Tuning",
+    "name_business": "AI Prompt Engineering & Context Design",
+    "icon": "brain",
+    "description": "Architecting prompt templates, context window packing, and guiding complex LLM logical reasoning paths.",
+    "description_business": "Designing structured prompts and context flows to optimize AI accuracy and lower API token costs.",
+    "category": "orchestration",
+    "color": "#FFEB3B",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "synchronizer-engine",
+        "title": "PrateekSync AI"
+      }
+    ]
+  },
+  {
+    "name": "AI-Assisted Engineering Workflows",
+    "name_business": "Rapid Software Delivery & AI Workflows",
+    "icon": "sparkles",
+    "description": "Accelerating build speed using agentic composer setups, visual prototypes, and automated task execution.",
+    "description_business": "Utilizing modern AI build pipelines to ship custom web platforms and tools significantly faster.",
+    "category": "orchestration",
+    "color": "#00E5FF",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      },
+      {
+        "id": "synchronizer-engine",
+        "title": "PrateekSync AI"
+      }
+    ]
+  },
+  {
+    "name": "Next.js & React App Architecture",
+    "name_business": "High-Performance Web Applications",
+    "icon": "atom",
+    "description": "Building full-stack web applications with Next.js 16 App Router, React 19, Server Components, and optimized rendering.",
+    "description_business": "Developing fast, SEO-optimized web applications and portals built on Next.js infrastructure.",
+    "category": "logic",
+    "color": "#3178C6",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      }
+    ]
+  },
+  {
+    "name": "Python Systems & Async APIs",
+    "name_business": "High-Speed Server APIs & Background Workers",
+    "icon": "terminal",
+    "description": "Developing backend microservices, asynchronous workers, and REST APIs using Python (FastAPI / Flask).",
+    "description_business": "Building backend services and API automation layers to power modern web apps.",
+    "category": "logic",
+    "color": "#3776AB",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "synchronizer-engine",
+        "title": "PrateekSync AI"
+      }
+    ]
+  },
+  {
+    "name": "PostgreSQL & Supabase Engineering",
+    "name_business": "Secure Cloud Database & Data Storage",
+    "icon": "database",
+    "description": "Designing relational schemas, Row-Level Security (RLS), pgvector semantic indexing, and Supabase BaaS integrations.",
+    "description_business": "Structuring secure databases with automated data access controls and cloud backend hosting.",
+    "category": "logic",
+    "color": "#3ECF8E",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "client-workspace",
+        "title": "Client Workspace"
+      }
+    ]
+  },
+  {
+    "name": "TypeScript & Type-Safe Architecture",
+    "name_business": "Reliable & Maintainable Codebases",
+    "icon": "shield",
+    "description": "Enforcing strict end-to-end type safety, shared interfaces, and runtime data contract validation across client and server.",
+    "description_business": "Writing robust, type-checked web application logic that minimizes software bugs and maintenance costs.",
+    "category": "logic",
+    "color": "#007ACC",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      },
+      {
+        "id": "client-workspace",
+        "title": "Client Workspace"
+      }
+    ]
+  },
+  {
+    "name": "API & Integration Pipelines",
+    "name_business": "System Integrations & Data Streaming",
+    "icon": "server",
+    "description": "Designing resilient REST endpoints, Server-Sent Events (SSE) streaming, and third-party API orchestration.",
+    "description_business": "Connecting third-party business services, payment portals, and real-time live data streams.",
+    "category": "logic",
+    "color": "#059669",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "client-workspace",
+        "title": "Client Workspace"
+      }
+    ]
+  },
+  {
+    "name": "Flutter & Cross-Platform Mobile",
+    "name_business": "Cross-Platform iOS & Android Apps",
+    "icon": "smartphone",
+    "description": "Architecting compiled mobile applications with Flutter/Dart, Riverpod state management, and declarative routing.",
+    "description_business": "Building high-performance native-feeling mobile applications for iOS and Android from a unified codebase.",
+    "category": "product",
+    "color": "#02569B",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "client-workspace",
+        "title": "Client Workspace"
+      }
+    ]
+  },
+  {
+    "name": "Product Strategy & UX Design",
+    "name_business": "Customer Journey & Experience Design",
+    "icon": "layout",
+    "description": "Defining user flows, functional requirements, and shipping friction-free MVPs aligned with user goals.",
+    "description_business": "Designing intuitive user interfaces and user flows that improve customer conversion and retention.",
+    "category": "product",
+    "color": "#FF1744",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      },
+      {
+        "id": "client-workspace",
+        "title": "Client Workspace"
+      }
+    ]
+  },
+  {
+    "name": "Design Systems & Web Performance",
+    "name_business": "Polished Frontend & Speed Optimization",
+    "icon": "paintbrush",
+    "description": "Crafting modular CSS systems, Framer Motion transitions, and optimizing Core Web Vitals (LCP, CLS, INP).",
+    "description_business": "Improving site loading speeds, visual polish, and responsive layouts across desktop and mobile devices.",
+    "category": "product",
+    "color": "#FF4081",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      },
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      }
+    ]
+  },
+  {
+    "name": "Privacy Sandboxing & Offline Architecture",
+    "name_business": "Local Device Privacy & Offline Security",
+    "icon": "shield",
+    "description": "Designing privacy-first applications operating strictly on local device runtimes with zero external data telemetry.",
+    "description_business": "Securing sensitive user data by processing files directly on the user's local device without external servers.",
+    "category": "product",
+    "color": "#00E676",
+    "level": "Level Max",
+    "status": "mastered",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "synchronizer-engine",
+        "title": "PrateekSync AI"
+      }
+    ]
+  },
+  {
+    "name": "Data Science & Numerical Modeling",
+    "name_business": "Business Intelligence & Data Insights",
+    "icon": "bar-chart",
+    "description": "Analyzing raw datasets, mathematical space transformations, NumPy/SciPy computation, and analytical modeling.",
+    "description_business": "Translating raw operational data into actionable insights, analytical dashboards, and predictive models.",
+    "category": "dynamic",
+    "color": "#00897B",
+    "level": "Active Quest",
+    "status": "quest",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      }
+    ]
+  },
+  {
+    "name": "Adaptive Stack & Rapid Prototyping",
+    "name_business": "Adaptive Technical Consultation & MVPs",
+    "icon": "zap",
+    "description": "Rapidly mastering and deploying tools as required to ship end-to-end web apps, internal dashboards, and automation tooling.",
+    "description_business": "Providing flexible end-to-end technical execution tailored to your specific project requirements.",
+    "category": "dynamic",
+    "color": "#FF9100",
+    "level": "Legendary",
+    "status": "legendary",
+    "projects": [
+      {
+        "id": "rag-lab",
+        "title": "Retriever AI"
+      },
+      {
+        "id": "scoping-studio",
+        "title": "Scoping Studio"
+      },
+      {
+        "id": "client-workspace",
+        "title": "Client Workspace"
+      },
+      {
+        "id": "synchronizer-engine",
+        "title": "PrateekSync AI"
+      }
+    ]
+  }
+]

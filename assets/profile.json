@@ -1,0 +1,1100 @@
+{
+  "name": "Prateeq Sharma",
+  "about": {
+    "business": {
+      "noir": "I'm Prateeq Sharma, a Forward Deployed Engineer and AI strategist who builds custom web applications, multimodal AI integrations, RAG platforms, and operational tools for businesses that want practical, high-ROI solutions.",
+      "facts": [
+        "SERVICE // Forward Deployed Engineering & AI Strategy",
+        "SPEED // Direct scoping to production deployment",
+        "VALUE // Multimodal AI & High-ROI Systems",
+        "LOCATION // Based in India, working remotely"
+      ],
+      "light": "I'm Prateeq Sharma, a Forward Deployed Engineer and AI strategist who builds custom web applications, multimodal AI integrations, RAG platforms, and operational tools for businesses that want practical, high-ROI solutions.",
+      "factsNoir": [
+        "Custom web applications with zero agency overhead.",
+        "Delivering production AI, multimodal pipelines & RAG systems directly to clients.",
+        "Performance, security, and usability kept in focus.",
+        "Working remotely with clients worldwide."
+      ]
+    },
+    "developer": {
+      "noir": "I'm Prateeq Sharma, a Forward Deployed AI Engineer focused on scalable web applications, multimodal LLM pipelines, structured prompt engineering, and production RAG architecture. I deliver clear system design, dependable code, and maintainable software.",
+      "facts": [
+        "ROLE // Forward Deployed AI Engineer",
+        "VELOCITY // Direct scoping to rapid production delivery",
+        "ENGINE // Multimodal AI, RAG Systems, & Next.js 16",
+        "LOCATION // Based in India, working remotely"
+      ],
+      "light": "I'm Prateeq Sharma, a Forward Deployed AI Engineer focused on scalable web applications, multimodal AI integrations, structured prompting, and production RAG architecture. I solve real business problems with clear structure and dependable delivery.",
+      "factsNoir": [
+        "Building scalable systems with a focused technical footprint.",
+        "Turning complex business goals into working software.",
+        "End-to-end ownership from architecture to deployment.",
+        "Based in India, working remotely."
+      ]
+    }
+  },
+  "email": "prateeqsharma@gmail.com",
+  "phone": "+91 9050433260",
+  "title": "Forward Deployed AI Engineer & Solutions Architect",
+  "github": "https://github.com/prat3010",
+  "intake": {
+    "goals": [
+      {
+        "id": "landing_page",
+        "label": "🚀 High-Converting Landing Page",
+        "shortLabel": "Landing Page",
+        "description": "Single-page lead generation or product launch page",
+        "primaryOutcome": "🚀 Increase Lead & Customer Conversion Rate",
+        "recommendedEngineId": "landing",
+        "compulsoryFeatureLabels": [
+          "Automated Email Workflows (Resend Transactional)"
+        ]
+      },
+      {
+        "id": "business_multipage",
+        "label": "🏢 Multi-Page Business Website",
+        "shortLabel": "Business Web",
+        "description": "Corporate profile with services, showcase, and blog",
+        "primaryOutcome": "🎨 Modernize Brand Identity & Digital Infrastructure",
+        "recommendedEngineId": "multipage",
+        "compulsoryFeatureLabels": [
+          "Automated Email Workflows (Resend Transactional)"
+        ]
+      },
+      {
+        "id": "ecommerce",
+        "label": "🛒 E-commerce & Digital Store",
+        "shortLabel": "E-commerce",
+        "description": "Product catalog, shopping cart, and online payments",
+        "primaryOutcome": "🛒 Boost Online Direct Sales & Payment Conversion",
+        "recommendedEngineId": "multipage",
+        "compulsoryFeatureLabels": [
+          "E-Commerce Storefront & Cart Module",
+          "Payment Gateway Integration (Razorpay)",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Automated Email Workflows (Resend Transactional)"
+        ]
+      },
+      {
+        "id": "booking_appointments",
+        "label": "📅 Booking & Appointment Platform",
+        "shortLabel": "Booking Platform",
+        "description": "Reservation scheduling, calendar sync, and upfront deposits",
+        "primaryOutcome": "📅 Streamline Booking & Upfront Payments",
+        "recommendedEngineId": "multipage",
+        "compulsoryFeatureLabels": [
+          "Booking & Appointments Module",
+          "Payment Gateway Integration (Razorpay)",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Automated Email Workflows (Resend Transactional)"
+        ]
+      },
+      {
+        "id": "saas_app",
+        "label": "🚀 Full-Stack SaaS Web Application",
+        "shortLabel": "SaaS MVP",
+        "description": "User accounts, interactive dashboards, and subscriptions",
+        "primaryOutcome": "🚀 Rapid MVP Launch & Subscription Scalability",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Payment Gateway Integration (Razorpay)",
+          "Admin Dashboard & Role Access Control (RBAC)"
+        ]
+      },
+      {
+        "id": "lms_portal",
+        "label": "🎓 LMS & Online Course Portal",
+        "shortLabel": "LMS Portal",
+        "description": "Student accounts, course player, and subscription billing",
+        "primaryOutcome": "🎓 Automated Course Delivery & Student Monetization",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "LMS & Online Course Portal Module",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Payment Gateway Integration (Razorpay)",
+          "Headless Blog & CMS Content Management"
+        ]
+      },
+      {
+        "id": "crm_admin",
+        "label": "📊 Internal CRM / Admin Control Center",
+        "shortLabel": "Admin CRM",
+        "description": "Private business dashboard, data management, and staff roles",
+        "primaryOutcome": "📊 Streamline Business Operations & Staff Workflow Automation",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "CRM & Lead Management Module",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Admin Dashboard & Role Access Control (RBAC)"
+        ]
+      },
+      {
+        "id": "ai_rag_app",
+        "label": "🤖 Custom AI & Vector RAG Platform",
+        "shortLabel": "AI RAG Platform",
+        "description": "Private document knowledge base, AI search, and assistant",
+        "primaryOutcome": "🧠 24/7 Document Knowledge Retrieval & Vector Search",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "Private AI Knowledge Base / Vector Search (RAG)",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Admin Dashboard & Role Access Control (RBAC)"
+        ]
+      },
+      {
+        "id": "autonomous_agents",
+        "label": "🤖 Autonomous AI Agent & Workflow Platform",
+        "shortLabel": "AI Agents Platform",
+        "description": "Autonomous AI agents, API tool execution, and automated business decision loops",
+        "primaryOutcome": "🤖 Automate Business Workflows with Autonomous AI Agents",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "Autonomous AI Agents & Workflow Automation",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Admin Dashboard & Role Access Control (RBAC)"
+        ]
+      },
+      {
+        "id": "voice_ai_agent_app",
+        "label": "🎙️ Custom Voice SaaS & Call Center Platform",
+        "shortLabel": "Voice Call Platform",
+        "description": "Multi-tenant voice platform with user accounts, live call transcripts, RBAC seat permissions, and phone routing",
+        "primaryOutcome": "🎙️ Automated 24/7 Real-Time Voice Assistant & Call Routing",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "Real-Time Voice AI Agent & WebRTC Call Assistant",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Admin Dashboard & Role Access Control (RBAC)"
+        ]
+      },
+      {
+        "id": "vision_ocr_saas",
+        "label": "👁️ Intelligent Document & OCR Extraction SaaS",
+        "shortLabel": "Document AI SaaS",
+        "description": "Automated invoice, contract, and identity document scanner with structured database export",
+        "primaryOutcome": "👁️ Automated Multimodal Document OCR & Data Extraction",
+        "recommendedEngineId": "saas",
+        "compulsoryFeatureLabels": [
+          "Multimodal AI Vision & Document Processing Engine",
+          "User Auth & Client Portal (Google/Magic Link)",
+          "Admin Dashboard & Role Access Control (RBAC)"
+        ]
+      },
+      {
+        "id": "standalone_voice_bot",
+        "label": "🎙️ Standalone Voice AI & Phone Assistant",
+        "shortLabel": "Voice AI Bot",
+        "description": "Embed a 24/7 real-time voice WebRTC widget onto your site or route inbound/outbound phone calls with webhook summaries",
+        "primaryOutcome": "🎙️ Embed 24/7 Real-Time Voice Widget & Phone Assistant",
+        "recommendedEngineId": "standalone_embed",
+        "compulsoryFeatureLabels": [
+          "Real-Time Voice AI Agent & WebRTC Call Assistant"
+        ],
+        "skipBrandAssets": true
+      },
+      {
+        "id": "standalone_chatbot",
+        "label": "💬 Standalone Embedded AI Chatbot Widget",
+        "shortLabel": "AI Chatbot Widget",
+        "description": "Embed a 24/7 AI chatbot widget with vector search, citations, and instant integration for any website",
+        "primaryOutcome": "💬 Embed 24/7 AI Knowledge Base & Support Chatbot",
+        "recommendedEngineId": "standalone_embed",
+        "compulsoryFeatureLabels": [
+          "Private AI Knowledge Base / Vector Search (RAG)"
+        ],
+        "skipBrandAssets": true
+      },
+      {
+        "id": "ai_strategy_consulting",
+        "label": "🧠 AI Strategy & Solutioning Audit",
+        "shortLabel": "AI Strategy Sprint",
+        "description": "Workflow audit, AI feasibility analysis, cost/latency modeling, and a custom 3-page architecture blueprint",
+        "primaryOutcome": "🧠 AI Technical Feasibility Audit & Architecture Blueprint",
+        "recommendedEngineId": "ai_strategy_audit",
+        "compulsoryFeatureLabels": [],
+        "skipBrandAssets": true
+      },
+      {
+        "id": "custom",
+        "label": "(Bespoke Scope)",
+        "shortLabel": "Custom Scope",
+        "description": "Tailored requirements with flexible component picking",
+        "primaryOutcome": "Tailored Architecture & Custom Web Scope",
+        "recommendedEngineId": "landing",
+        "compulsoryFeatureLabels": []
+      }
+    ],
+    "title": "PROJECT DISCOVERY & SCOPING BRIEF",
+    "engines": [
+      {
+        "id": "landing",
+        "title": "Landing Page Core Engine",
+        "tier": "Tier 1",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "laymanDescription": "A single, ultra-fast, high-converting webpage built to capture leads, showcase your brand, and turn visitors into clients.",
+        "techSpecs": "Next.js 16 App Router, Responsive Motion UI, CSS Modules, ReCAPTCHA v3, Telemetry, SEO Schema"
+      },
+      {
+        "id": "multipage",
+        "title": "Multi-Page Web App Core Engine",
+        "tier": "Tier 2",
+        "priceINR": 55000,
+        "priceUSD": 750,
+        "laymanDescription": "A complete multi-page business website (Home, About, Services, Case Studies, Contact) with smooth page transitions and consistent branding.",
+        "techSpecs": "Multi-page routing (3–6 pages), Framer Motion Page Transitions, Shared Layout Shell, Dynamic Routes"
+      },
+      {
+        "id": "saas",
+        "title": "Full-Stack SaaS MVP Core Engine",
+        "tier": "Tier 3",
+        "priceINR": 175000,
+        "priceUSD": 2400,
+        "laymanDescription": "A production software foundation connected to a cloud database for web apps where users create accounts, manage data, and run software workflows.",
+        "techSpecs": "Full Web App Shell, Supabase Encrypted PostgreSQL Architecture, High-Speed Server Caching, Production Vercel Wiring"
+      },
+      {
+        "id": "ai_strategy_audit",
+        "title": "AI Strategy & Architecture Audit",
+        "tier": "Sprint Tier",
+        "priceINR": 20000,
+        "priceUSD": 300,
+        "laymanDescription": "A 60-minute operational workflow audit to identify high-ROI AI opportunities, resolve technical bottlenecks, and deliver a 3-page custom AI Integration Architecture Blueprint.",
+        "techSpecs": "Operational Bottleneck Analysis, AI Feasibility & Stack Selection, Cost/Latency Modeling, Custom 3-Page Architecture Blueprint PDF",
+        "hideFromFullProject": true
+      },
+      {
+        "id": "standalone_embed",
+        "title": "Micro-Widget Script Core Engine",
+        "tier": "Tier 0",
+        "priceINR": 15000,
+        "priceUSD": 200,
+        "laymanDescription": "Standalone script loader and widget host for embedding single-purpose tools (chatbots, calculators, booking widgets) onto existing websites.",
+        "techSpecs": "Script Loader, iFrame Host, CORS Validation, Shadow DOM Isolation, Webhook Messaging",
+        "hideFromFullProject": true
+      }
+    ],
+    "features": [
+      {
+        "id": "auth",
+        "label": "User Auth & Client Portal (Google/Magic Link)",
+        "priceINR": 25000,
+        "priceUSD": 350,
+        "laymanDescription": "Allows your customers to securely sign in using Google or Email links and access their private personal dashboard.",
+        "techSpecs": "Google OAuth 2.0, Passwordless Magic Links, Row-Level Database Security (RLS), Encrypted Session Tokens",
+        "recommendedMaintenanceId": "standard"
+      },
+      {
+        "id": "payments",
+        "label": "Payment Gateway Integration (Razorpay)",
+        "priceINR": 45000,
+        "priceUSD": 600,
+        "laymanDescription": "Enables your website to collect payments via Credit Cards, Apple Pay, UPI, or subscriptions with automatic digital invoicing.",
+        "techSpecs": "Razorpay Webhook Listeners, 1-Click Checkout, Recurring Billing, PCI-compliant hosted checkout configuration with sensitive card data handled by the payment provider",
+        "recommendedMaintenanceId": "standard"
+      },
+      {
+        "id": "cms",
+        "label": "Headless Blog & CMS Content Management",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "laymanDescription": "Gives you an easy backend manager to publish blog posts, news, or case studies anytime without touching code, boosting your Google ranking.",
+        "techSpecs": "Markdown Content Parser, Supabase Database Tables, Instant On-Demand Cache Refresh, Search-Engine (SEO) Metadata",
+        "recommendedMaintenanceId": "standard"
+      },
+      {
+        "id": "ai_rag",
+        "label": "Private AI Knowledge Base / Vector Search (RAG)",
+        "priceINR": 125000,
+        "priceUSD": 1700,
+        "laymanDescription": "An intelligent AI assistant trained exclusively on your business documents, FAQs, and PDFs that answers customer questions 24/7 with source citations.",
+        "techSpecs": "AI Vector Indexing & Document Embeddings, Chunking Pipeline, Semantic Search, Presigned Citation Downloads, Feedback Telemetry",
+        "recommendedMaintenanceId": "premium"
+      },
+      {
+        "id": "ai_agents",
+        "label": "Autonomous AI Agents & Workflow Automation",
+        "priceINR": 135000,
+        "priceUSD": 1800,
+        "laymanDescription": "Autonomous AI agents that execute business tasks, search the web, call external APIs, and automate multi-step operational workflows.",
+        "techSpecs": "Multi-Agent Orchestration, Tool Calling & API Actions, Web Scraping & Crawling Hooks, Webhook Execution",
+        "recommendedMaintenanceId": "premium"
+      },
+      {
+        "id": "admin",
+        "label": "Admin Dashboard & Role Access Control (RBAC)",
+        "priceINR": 75000,
+        "priceUSD": 1000,
+        "laymanDescription": "A private internal command center for you and your team to view real-time traffic, manage customer data, and assign staff permissions.",
+        "techSpecs": "High-Performance Visitor Analytics Engine, Real-Time Data Charts, Content Management Forms, Role Access Security Guards"
+      },
+      {
+        "id": "email",
+        "label": "Automated Email Workflows (Resend Transactional)",
+        "priceINR": 15000,
+        "priceUSD": 200,
+        "laymanDescription": "Sends instant, professionally branded email receipts, welcome sequences, or contact notifications directly to your clients whenever they take action.",
+        "techSpecs": "Resend Transactional API, Custom HTML Templates, SMTP Fallbacks, Delivery Failure Telemetry"
+      },
+      {
+        "id": "booking",
+        "label": "Booking & Appointments Module",
+        "priceINR": 50000,
+        "priceUSD": 700,
+        "laymanDescription": "Lets customers book services, reserve time slots, and pay deposits online with calendar syncing and automatic reminders.",
+        "techSpecs": "Availability Calendar, Time-Slot Scheduling, Calendar Sync (Google/iCal), Deposit Holds, Booking Reminders",
+        "dependsOn": [
+          "payments",
+          "auth"
+        ]
+      },
+      {
+        "id": "commerce",
+        "label": "E-Commerce Storefront & Cart Module",
+        "priceINR": 75000,
+        "priceUSD": 1000,
+        "laymanDescription": "A complete online store with product catalog, shopping cart, secure checkout, and order management.",
+        "techSpecs": "Product Catalog, Cart & Checkout Flow, Inventory Management, Order Confirmation Emails",
+        "dependsOn": [
+          "payments",
+          "auth"
+        ]
+      },
+      {
+        "id": "lms",
+        "label": "LMS & Online Course Portal Module",
+        "priceINR": 85000,
+        "priceUSD": 1150,
+        "laymanDescription": "Student enrollment, a course player with progress tracking, and gated lesson content for online training.",
+        "techSpecs": "Course Builder, Video/Text Lesson Player, Progress Tracking, Enrollment & Certificates",
+        "dependsOn": [
+          "payments",
+          "auth"
+        ]
+      },
+      {
+        "id": "crm",
+        "label": "CRM & Lead Management Module",
+        "priceINR": 60000,
+        "priceUSD": 800,
+        "laymanDescription": "A private pipeline to track leads, customers, deals, and team activity with custom fields and exports.",
+        "techSpecs": "Deal Pipeline & Kanban, Custom Fields, Activity Timeline, Team Permissions, Export Tools",
+        "dependsOn": [
+          "auth"
+        ]
+      },
+      {
+        "id": "pwa",
+        "label": "Progressive Web App (PWA) & Offline Module",
+        "priceINR": 35000,
+        "priceUSD": 450,
+        "laymanDescription": "Turns your web app into an installable app-like experience with offline support, push notifications, and home-screen launch.",
+        "techSpecs": "Service Worker Caching, Web App Manifest, Install Prompts, Push Notifications, Offline Fallback Shell"
+      },
+      {
+        "id": "i18n",
+        "label": "Multilingual & i18n Localization Module",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "laymanDescription": "Renders your site or app in multiple languages with automatic browser detection, currency-aware pricing, and SEO language tags.",
+        "techSpecs": "i18n Routing & Dictionaries, Locale Auto-Detection, hreflang SEO Tags, Date/Currency Localization"
+      },
+      {
+        "id": "integrations",
+        "label": "Third-Party Integrations (Slack/Zapier/Webhooks)",
+        "priceINR": 40000,
+        "priceUSD": 550,
+        "laymanDescription": "Connects your app to the tools you already use — Slack alerts, Zapier automations, and outbound webhooks to third-party services.",
+        "techSpecs": "Slack Notifications, Zapier/Webhook Connectors, Outbound Event Hooks, Retry & Delivery Logging"
+      },
+      {
+        "id": "video",
+        "label": "Video Hosting & Streaming Module",
+        "priceINR": 65000,
+        "priceUSD": 850,
+        "laymanDescription": "Uploads, transcodes, and streams video courses or marketing content inside your app with secure playback and progress tracking.",
+        "techSpecs": "Transcoding Pipeline, Adaptive Bitrate Player, Secure Signed Playback, Upload Dashboards, Watch Progress"
+      },
+      {
+        "id": "migration",
+        "label": "Legacy Database & Data Migration",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "laymanDescription": "Extracts, transforms, and imports user accounts, posts, or legacy SQL tables into your new cloud database.",
+        "techSpecs": "ETL Pipeline, Supabase DB Schema Mapping, Data Cleansing, Foreign Key Integrity Verification, Migration Telemetry",
+        "autoIncludeOnLegacy": true
+      },
+      {
+        "id": "ai_voice_agent",
+        "label": "Real-Time Voice AI Agent & WebRTC Call Assistant",
+        "priceINR": 95000,
+        "priceUSD": 1250,
+        "laymanDescription": "A real-time conversational voice AI widget embedded into your website or app that handles voice intake, customer support calls, or voice appointment bookings with sub-second latency.",
+        "techSpecs": "LiveKit WebRTC, Deepgram STT, ElevenLabs TTS / OpenAI Realtime, Webhook Function Calling, Call Transcript Telemetry",
+        "recommendedMaintenanceId": "premium"
+      },
+      {
+        "id": "ai_vision_ocr",
+        "label": "Multimodal AI Vision & Document Processing Engine",
+        "priceINR": 75000,
+        "priceUSD": 1000,
+        "laymanDescription": "Automated document, receipt, invoice, and image scanner powered by multimodal AI that extracts structured JSON data and populates your database.",
+        "techSpecs": "Gemini 1.5 / Claude Vision API, Schema Validation, PDF/Image OCR Extraction Pipeline, Supabase Storage Sync",
+        "recommendedMaintenanceId": "standard"
+      }
+    ],
+    "subtitle": "Fill out this brief or download the printable PDF version for your team/client. Receive a fixed-price proposal within 24 hours.",
+    "categories": [
+      "Tier 1: High-Converting Landing Page (Single Page)",
+      "Tier 2: Custom Multi-Page Website (3–6 Pages)",
+      "Tier 3: Full-Stack Web Application + Admin Dashboard",
+      "Tier 4: Private AI Assistant / RAG Integration"
+    ],
+    "brandAssets": [
+      {
+        "id": "ready",
+        "label": "All Brand Assets Ready (Figma, Adobe XD, Logo & Copy)",
+        "priceINR": 0,
+        "priceUSD": 0,
+        "description": "Client supplies Figma / Adobe XD design files, vector logo, color kit, and text content.",
+        "designReadiness": "figma_ready"
+      },
+      {
+        "id": "copy",
+        "label": "Need Technical Copywriting & Section Formatting",
+        "priceINR": 15000,
+        "priceUSD": 200,
+        "description": "Professional tech copywriting, tagline crafting, and bullet formatting. Includes up to 5 pages of copy with 1 revision round.",
+        "designReadiness": "wireframes_ready"
+      },
+      {
+        "id": "scratch",
+        "label": "Starting from Scratch (Starter Brand Kit & Copy)",
+        "priceINR": 45000,
+        "priceUSD": 600,
+        "description": "Starter Brand Kit: custom logo concepts, color palette, typography pairing, and copywriting. Includes up to 3 logo concepts and 2 revision rounds; final brand files delivered as vectors.",
+        "designReadiness": "concept_only"
+      }
+    ],
+    "assetOptions": [
+      "All Brand Assets Ready (Logo SVG, Copywriting, Media)",
+      "Logo & Colors Ready (Need Copywriting & Formatting)",
+      "Starting from Scratch (Need Logo & Brand Kit)"
+    ],
+    "quickServices": [
+      {
+        "id": "chatbot",
+        "label": "💬 AI Chatbot Widget",
+        "laymanDescription": "24/7 3rd-party AI chatbot widget (Voiceflow/Tidio) embedded on your website to answer FAQs, capture leads, and reduce support workload.",
+        "techSpecs": "Script Loader, Shadow DOM Isolation, System Prompt Configuration, Fallback Routing, Webhook Messaging",
+        "priceINR": 20000,
+        "priceUSD": 250,
+        "turnaround": "5–7 days",
+        "category": "ai"
+      },
+      {
+        "id": "voice_ai_setup",
+        "label": "🎙️ Real-Time Voice AI / Phone Bot Setup",
+        "laymanDescription": "Embed a 24/7 conversational voice widget on your website or setup an automated inbound/outbound phone call assistant with email/CRM webhook notifications.",
+        "techSpecs": "LiveKit WebRTC Embed, Deepgram STT, ElevenLabs/OpenAI Realtime TTS, Twilio Voice Webhooks, Call Transcript Telemetry",
+        "priceINR": 45000,
+        "priceUSD": 600,
+        "turnaround": "5–7 days",
+        "category": "ai"
+      },
+      {
+        "id": "vision_ocr_setup",
+        "label": "👁️ Multimodal Document OCR Scanner",
+        "laymanDescription": "Automated invoice, receipt, ID document, and PDF scanner powered by vision AI that extracts structured JSON data to your system.",
+        "techSpecs": "Gemini/Claude Vision API, Schema Validation, PDF/Image OCR Extraction Pipeline, Webhook Export",
+        "priceINR": 40000,
+        "priceUSD": 500,
+        "turnaround": "5–7 days",
+        "category": "ai"
+      },
+      {
+        "id": "rag_knowledge_base",
+        "label": "🧠 AI Knowledge Base (RAG)",
+        "laymanDescription": "Train an AI on your business documents, PDFs, and FAQs so it answers questions with source citations.",
+        "techSpecs": "pgvector Embeddings, Document Chunking, Semantic Search, Presigned Citation Downloads, Feedback Telemetry",
+        "priceINR": 125000,
+        "priceUSD": 1700,
+        "turnaround": "7–14 days",
+        "category": "ai"
+      },
+      {
+        "id": "transactional_email",
+        "label": "📧 Transactional Email Setup",
+        "laymanDescription": "Branded email notifications (welcome, receipt, password reset) with SPF/DKIM/DMARC verification so emails land in inbox, not spam.",
+        "techSpecs": "Resend/SendGrid Integration, SPF/DKIM/DMARC DNS Auth, Custom HTML Templates, Delivery Telemetry",
+        "priceINR": 15000,
+        "priceUSD": 200,
+        "turnaround": "3–5 days",
+        "category": "email"
+      },
+      {
+        "id": "payment_gateway",
+        "label": "💳 Payment Gateway Integration",
+        "laymanDescription": "Add Razorpay/Stripe checkout to your existing site for one-time payments or subscriptions with automatic invoicing.",
+        "techSpecs": "Razorpay/Stripe Webhooks, Checkout Flow, Recurring Billing, PCI-Compliant Hosted Checkout",
+        "priceINR": 45000,
+        "priceUSD": 600,
+        "turnaround": "5–7 days",
+        "category": "integration"
+      },
+      {
+        "id": "api_integration",
+        "label": "🔗 Third-Party API Integration",
+        "laymanDescription": "Connect your site to Slack, Zapier, Google Sheets, CRM, or any external service with webhook automation.",
+        "techSpecs": "Webhook Connectors, Serverless Route Handlers, Retry & Delivery Logging, Outbound Event Hooks",
+        "priceINR": 40000,
+        "priceUSD": 550,
+        "turnaround": "3–7 days",
+        "category": "integration"
+      },
+      {
+        "id": "speed_optimization",
+        "label": "⚡ Core Web Vitals & Speed Optimization",
+        "laymanDescription": "Fix loading speed, interaction lag, and layout shifts to rank higher on Google and load under 2 seconds.",
+        "techSpecs": "LCP/INP/CLS Audit & Fix, Image Compression, Script Deferral, Font Optimization, CDN Caching",
+        "priceINR": 25000,
+        "priceUSD": 350,
+        "turnaround": "3–5 days",
+        "category": "performance"
+      },
+      {
+        "id": "seo_audit",
+        "label": "🔍 Technical SEO Audit & Fix",
+        "laymanDescription": "Meta tags, structured JSON-LD data, sitemap, robots.txt, OpenGraph cards, and canonical tags for better Google indexing.",
+        "techSpecs": "JSON-LD Schema Markup, Canonical Tags, Sitemap Generation, robots.txt, OpenGraph & Twitter Cards",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "turnaround": "3–7 days",
+        "category": "performance"
+      },
+      {
+        "id": "accessibility_audit",
+        "label": "🚼 WCAG Accessibility Audit & Fixes",
+        "laymanDescription": "WCAG 2.1 compliance: screen readers, keyboard navigation, color contrast, ARIA labels to prevent legal claims.",
+        "techSpecs": "WCAG 2.1 AA Audit, ARIA Landmarks, Keyboard Navigation, Color Contrast Fixes, Screen Reader Testing",
+        "priceINR": 40000,
+        "priceUSD": 500,
+        "turnaround": "5–7 days",
+        "category": "performance"
+      },
+      {
+        "id": "i18n_setup",
+        "label": "🌐 Multilingual / i18n Setup",
+        "laymanDescription": "Multiple languages with browser auto-detection, locale-aware URLs, and SEO-friendly hreflang tags.",
+        "techSpecs": "next-intl / react-i18next, Locale Auto-Detection, hreflang SEO Tags, Translation JSON Structure",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "turnaround": "5–7 days",
+        "category": "integration"
+      },
+      {
+        "id": "pwa_conversion",
+        "label": "📱 PWA Conversion",
+        "laymanDescription": "Turn your website into an installable app with offline support, home screen icon, and splash screen.",
+        "techSpecs": "Service Worker, Web App Manifest, Install Prompts, Offline Fallback Shell, Push Notifications",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "turnaround": "3–5 days",
+        "category": "integration"
+      },
+      {
+        "id": "analytics_setup",
+        "label": "📊 Analytics & Event Tracking",
+        "laymanDescription": "Custom event tracking, conversion funnels, and dashboard setup so you know exactly how visitors use your site.",
+        "techSpecs": "GA4/PostHog/Custom Events, Conversion Funnel Setup, Dashboard Widgets, UTM Tracking",
+        "priceINR": 20000,
+        "priceUSD": 250,
+        "turnaround": "2–4 days",
+        "category": "performance"
+      },
+      {
+        "id": "data_migration",
+        "label": "🗄️ Data Migration",
+        "laymanDescription": "Clean, transform, and import legacy data (spreadsheets, old databases) into modern cloud database without data loss.",
+        "techSpecs": "ETL Pipeline, Schema Mapping, Data Cleansing, Foreign Key Integrity, Migration Verification",
+        "priceINR": 30000,
+        "priceUSD": 400,
+        "turnaround": "3–7 days",
+        "category": "integration"
+      }
+    ],
+    "featureOptions": [
+      "Contact Form / Lead Capture (ReCAPTCHA Protected)",
+      "Payment Gateway (Razorpay)",
+      "User Auth & Client Portal (Google/Magic Link)",
+      "Headless Blog / CMS Content Management",
+      "Private AI Knowledge Base / Vector Search (RAG)",
+      "Admin Dashboard & Role Access Control",
+      "Automated Email Workflows (Resend Transactional)",
+      "Privacy-Compliant Analytics & Visitor Telemetry"
+    ],
+    "timelineOptions": [
+      "Express Delivery Sprint (7–10 Days - Rush Fee Applies)",
+      "Standard Turnaround (2–4 Weeks)",
+      "Flexible Timeline"
+    ],
+    "maintenancePlans": [
+      {
+        "id": "basic",
+        "name": "Basic Care Plan",
+        "priceINR": 5000,
+        "priceUSD": 70,
+        "period": "/ month",
+        "badge": "💡 Recommended for Landing Pages",
+        "laymanDescription": "Keeps your server healthy, creates daily automated database backups, installs security patches, and ensures your site stays online 24/7.",
+        "techSpecs": "Vercel/Supabase Uptime Monitoring, Daily PostgreSQL Backups, SSL Renewals, Security Dependency Updates",
+        "includes": [
+          "Hosting support & SSL management",
+          "Daily automated database backups",
+          "Dependency & security patching",
+          "Minor bug fixes & uptime monitoring"
+        ],
+        "responseTime": "Within 2 business days",
+        "includedHours": "Up to 1 hour of developer time/month",
+        "overageRules": "Overage beyond the included hours requires written approval and is billed separately. Unused hours do not roll over."
+      },
+      {
+        "id": "standard",
+        "name": "Standard Care Plan",
+        "priceINR": 10000,
+        "priceUSD": 140,
+        "period": "/ month",
+        "badge": "💡 Recommended for Auth/Payments/CMS",
+        "laymanDescription": "Includes everything in Basic plus up to 4 hours of monthly developer support to edit text, swap images, update pages, or tweak designs whenever you need.",
+        "techSpecs": "Everything in Basic + 3–4 Hours Monthly Dev Allocation, Core Web Vitals Performance Tuning, Content Schema Updates",
+        "includes": [
+          "Everything in Basic Care",
+          "Monthly text & media content updates",
+          "3–4 hours of dedicated dev time/month",
+          "Performance & page speed tuning"
+        ],
+        "responseTime": "Within 1 business day",
+        "includedHours": "3–4 hours of developer time/month",
+        "overageRules": "Overage beyond the included hours requires written approval and is billed separately. Unused hours do not roll over."
+      },
+      {
+        "id": "premium",
+        "name": "Premium AI & Dev SLA Care Plan",
+        "priceINR": 35000,
+        "priceUSD": 475,
+        "period": "/ month",
+        "badge": "💡 Recommended for AI Chatbot & RAG Engines",
+        "laymanDescription": "For critical business apps and AI engines. Includes a guaranteed priority response SLA, AI model accuracy tuning, SEO reports, and dedicated dev hours.",
+        "techSpecs": "24-Hour Priority SLA, AI Vector Index Tuning & Latency Monitoring, SEO Analytics Reports, Dedicated Feature Engineering",
+        "includes": [
+          "Priority 24-hour SLA response",
+          "AI Vector DB & LLM latency monitoring",
+          "Dedicated feature development hours",
+          "Analytics & SEO health reports"
+        ],
+        "responseTime": "Within 24 hours (response-not-resolution commitment)",
+        "includedHours": "Up to 8 hours of developer time/month",
+        "overageRules": "Overage beyond the included hours requires written approval and is billed separately. Unused hours do not roll over. Third-party service billing is excluded and billed directly to the client."
+      },
+      {
+        "id": "self",
+        "name": "Self-Managed (Complimentary 30-Day Warranty)",
+        "priceINR": 0,
+        "priceUSD": 0,
+        "period": "",
+        "badge": "💡 30-Day Warranty Included",
+        "laymanDescription": "Includes 30 days of complimentary technical support post-launch. Client manages cloud hosting and database updates afterwards.",
+        "techSpecs": "30-Day Post-Launch Bug Warranty, Developer Handover Documentation",
+        "includes": [
+          "30 days complimentary post-launch support",
+          "Client manages cloud hosting & patches afterwards"
+        ],
+        "responseTime": "Within 2 business days (warranty period)",
+        "includedHours": "Complimentary warranty support only",
+        "overageRules": "Post-warranty work is billed separately under a paid care plan."
+      }
+    ],
+    "middlemanAgreement": {
+      "sections": [
+        {
+          "key": "parties",
+          "lines": [
+            "This Agreement is entered into between {{developerName}} (\"Developer\"), a freelance software engineer operating through prateeq.in, and {{partnerName}} (\"Partner\", \"Sales Representative\", or \"Sales Rep\"), in respect of the referral and closing of software development projects.",
+            "- \"Client\" means any person, company, or entity introduced by the Partner to the Developer and who agrees to purchase the Developer's services.",
+            "- \"Qualified Client\" means a Client who has signed the Developer's Project Scoping Specification and paid the 50% upfront deposit.",
+            "- \"Net Funds\" means amounts actually cleared and retained in the Developer's bank accounts in respect of a project, net of refunds, chargebacks, and applicable tax deductions.",
+            "- \"Recurring Care Plan\" means the Developer's paid monthly maintenance, hosting, and support retainer billed to a Client after project launch.",
+            "- \"Commission\" means the compensation payable to the Partner under Section 3, calculated as a percentage of Net Funds.",
+            "- \"Intellectual Property\" means the Developer's source code, designs, database schemas, architecture, documentation, and all other digital assets produced in connection with any project."
+          ],
+          "heading": "1. PARTIES & DEFINITIONS"
+        },
+        {
+          "key": "purpose",
+          "lines": [
+            "The purpose of this Agreement is to set out the commercial terms, commission structure, payout schedule, and operating rules under which the Partner introduces prospective Clients to the Developer for web development, custom software, and AI integration projects.",
+            "- The Partner acts as an independent introducer only, and not as an employee, agent, or legal representative of the Developer.",
+            "- The Partner has no authority to bind the Developer to any contract, price, or undertaking, whether verbally or in writing.",
+            "- The Partner will introduce Clients, encourage completion of the Developer's Project Scoping Lab & Instant Quote questionnaire, and support a warm handoff to the Developer.",
+            "- The Developer is responsible for scoping, pricing, delivery, and all client-facing terms after qualification."
+          ],
+          "heading": "2. PURPOSE & ROLES OF ENGAGEMENT"
+        },
+        {
+          "key": "commission",
+          "lines": [
+            "For every Qualified Client, the Partner earns the tiered Commission set out in the table below, computed as a percentage of Net Funds.",
+            "The tier is selected by the signed contract value of the project. The Developer may adjust commission percentages only by a written note signed at the time such Client is introduced; any such adjustment applies only to that specific Client."
+          ],
+          "heading": "3. COMMISSION TIER STRUCTURE & PAYOUT RATES"
+        },
+        {
+          "key": "payment",
+          "lines": [
+            "- Rule 1 (No Out-of-Pocket Liability): The Developer will never pay Commission out of operating funds before Client funds clear the Developer's bank accounts. A Commission obligation arises only once Net Funds have been realized.",
+            "- Rule 2 (Proportional Schedule): 50% of the Commission is paid within 48 business hours of receiving the Qualified Client's 50% upfront deposit; the remaining 50% is paid within 48 business hours of receiving the Qualified Client's final 50% balance.",
+            "- Rule 3 (Cancellations & Defaults): If a Client defaults or partially cancels the project, the Commission is recalculated strictly against the Net Funds actually collected and retained. No Commission is payable on refunded, chargebacked, or disputed sums.",
+            "- Recurring Care: For Clients who subscribe to a Recurring Care Plan, the Partner is paid the recurring Commission rate each month, on cleared Net Funds, for as long as the care plan remains active."
+          ],
+          "heading": "4. PAYMENT & DISBURSEMENT RULES"
+        },
+        {
+          "key": "qualification",
+          "lines": [
+            "The Partner introduces the referred Client via a warm email introduction or the Project Scoping Lab & Instant Quote wizard at https://prateeq.in/scoping (where clients can configure custom scopes and access their private Client Workspace Dashboard at https://prateeq.in/dashboard). A project is considered Qualified, and the Partner's Commission becomes committed, when the Client signs the relevant Scoping Specification and pays the 50% upfront deposit.",
+            "The Developer retains sole authority to accept or reject any referred Client, scope, budget, or project for any reason, including technical feasibility. A rejection does not create any obligation to pay Commission."
+          ],
+          "heading": "5. CLIENT HANDOFF & PROJECT QUALIFICATION"
+        },
+        {
+          "key": "attribution",
+          "lines": [
+            "- Attribution: A Client is attributed to the Partner only if the introduction was made through the Partner's intake link or a warm email that names the Partner. If more than one introducer claims the same Client, the earlier timestamped introduction (per the intake form or email records) prevails. The Developer's good-faith determination of the first reference, following a written explanation, is final.",
+            "- Trailing Commission: For as long as this Agreement is in effect, and for twelve (12) months after termination, the Partner continues to earn Commission on additional projects or Recurring Care Plans purchased by a Qualified Client whom the Partner originally introduced, provided the Client was Qualified while the contract was in force.",
+            "- Expiry: If a referred Client does not become qualified within twelve months of the original introduction, the Partner's right to Commission in respect of that Client lapses unless both parties agree otherwise in writing."
+          ],
+          "heading": "6. LEAD ATTRIBUTION & TRAILING COMMISSIONS"
+        },
+        {
+          "key": "confidentiality",
+          "lines": [
+            "- Non-Circumvention: The Partner agrees not to bypass the Developer or to refer Introduced Clients to alternative software developers without the Developer's prior written consent.",
+            "- Codebase & IP Ownership: All code, data, and other deliverables created for a project are the Developer's property until 100% of the applicable project contract fees are paid by the Client.",
+            "- Confidentiality: Both parties undertake to keep project quotations, Client contact details, commercial terms, and the contents of this Agreement strictly confidential."
+          ],
+          "heading": "7. NON-CIRCUMVENTION & CONFIDENTIALITY"
+        },
+        {
+          "key": "ip",
+          "lines": [
+            "Until the applicable project's contract fees are paid in full, all code, architecture, design, and deliverables remain the Developer's exclusive property. Ownership transfers to the Client only upon full payment and subject to the Developer's own project agreement with that Client.",
+            "The Partner acquires no rights in the Developer's methodology, libraries, or reusable components, many of which are licensed and not assigned."
+          ],
+          "heading": "8. INTELLECTUAL PROPERTY & CODEBASE OWNERSHIP"
+        },
+        {
+          "key": "termination",
+          "lines": [
+            "- This Agreement takes effect on the Effective Date and continues indefinitely until terminated.",
+            "- Either party may terminate this Agreement at any time with 30 days' prior written notice.",
+            "- Either party may also terminate with immediate effect on written notice if the other party materially defaults under this Agreement and fails to remedy within 7 days of written notice.",
+            "- Commissions accrued and payable for Qualified, validly contracted and funded work at the date of termination remain due and are paid under Section 4.",
+            "- The obligations under Sections 6 (Trailing Commissions), 7 (Confidentiality), and 8 (Intellectual Property) survive termination."
+          ],
+          "heading": "9. TERM & TERMINATION"
+        },
+        {
+          "key": "liability",
+          "lines": [
+            "- Each party represents that it has the full right and authority to enter into and perform its obligations under this Agreement.",
+            "- The Developer warrants that project services will be provided with reasonable skill and care, but makes no guarantee of specific project outcomes or profitability.",
+            "- Subject to applicable law, the Developer's total liability under or in connection with this Agreement shall not exceed the total Commission paid or accrued to the Partner in the twelve months preceding the event giving rise to the claim.",
+            "- Neither party shall be liable to the other for any indirect, incidental, consequential, or loss-of-profit damages."
+          ],
+          "heading": "10. REPRESENTATIONS, WARRANTIES & LIMITATION OF LIABILITY"
+        },
+        {
+          "key": "taxes",
+          "lines": [
+            "- Each party is responsible for filing and paying its own tax obligations on amounts received under this Agreement.",
+            "- Where applicable law requires tax to be deducted or withheld (for example, Indian TDS), the Developer may deduct such amount before paying Commission and will furnish the corresponding certificate to the Partner.",
+            "- Commission is paid to the Partner's bank or payout details on file, unless updated by the Partner in writing under Section 13.",
+            "- Neither party will offer bribes, gifts, or unlawful inducements to any Client or counterparty in connection with this Agreement."
+          ],
+          "heading": "11. TAXES & COMPLIANCE"
+        },
+        {
+          "key": "governance",
+          "lines": [
+            "This Agreement is governed by and construed in accordance with the laws of India, without regard to its conflict-of-laws principles.",
+            "The parties shall first seek to resolve any dispute amicably through written notice and a good-faith mediation video call within 30 days.",
+            "If the dispute is not resolved within 60 days, it shall be referred to a sole arbitrator appointed by mutual agreement, the seat and venue of arbitration being a neutral location in India, conducted in English, whose decision shall be final and binding in accordance with the law in force on arbitration in India. Each party bears its own costs.",
+            "For any matter not subject to arbitration, the courts having territorial jurisdiction over the Developer's principal place of business in India shall have exclusive jurisdiction, and any claims are subject to the limitations in Section 10."
+          ],
+          "heading": "12. GOVERNING LAW & DISPUTE RESOLUTION"
+        },
+        {
+          "key": "entire",
+          "lines": [
+            "- Entire Agreement: This Agreement, together with any documents expressly referred to in it, constitutes the entire agreement between the parties and supersedes all prior discussions and understandings.",
+            "- Amendments: No amendment, waiver, or adjustment is binding unless made in writing and signed by both parties.",
+            "- Severability: If any provision is held unenforceable, that provision is limited or severed, and the remainder of the Agreement continues in full force.",
+            "- Force Majeure: Neither party is liable for delays or failures caused by events beyond its reasonable control.",
+            "- Notices: Notices under this Agreement are delivered to the contact email on file for each party, unless changed in a signed written notice."
+          ],
+          "heading": "13. ENTIRE AGREEMENT & GENERAL PROVISIONS"
+        },
+        {
+          "key": "signature",
+          "lines": [
+            "By signing below (or by providing an electronic signature or documented written acceptance), the parties confirm that they have read and understood the entire Agreement, including the Commission Structure in Section 3 and the Payment & Disbursement Rules in Section 4, and agree to be bound by its terms."
+          ],
+          "heading": "SIGNATURE & AGREEMENT ACCEPTANCE"
+        }
+      ],
+      "partnerName": "[Partner Name]",
+      "partnerEmail": "",
+      "developerName": "Prateeq Sharma",
+      "effectiveDate": "",
+      "developerEmail": "prateeqsharma@gmail.com",
+      "tier1Commission": "10%",
+      "tier2Commission": "12%",
+      "tier3Commission": "15%",
+      "disbursementRules": [
+        "Rule 3.1 (No Out-of-Pocket Liability): Developer will never pay commissions out-of-pocket prior to client funds clearing bank accounts.",
+        "Rule 3.2 (Proportional Payout Schedule): 50% of Commission disbursed within 48 business hours of receiving Client's 50% Upfront Deposit. 50% disbursed upon receiving Client's Final 50% Balance.",
+        "Rule 3.3 (Cancellations & Defaults): In the event of a client default or partial scope cancellation, commission is calculated strictly on net funds actually collected and retained."
+      ],
+      "recurringCommission": "10%",
+      "agreedElectronically": "The parties acknowledge that this Agreement may be accepted and signed electronically, and an electronic signature or a documented email acceptance of these terms shall have the same force and effect as a manually executed signature.",
+      "confidentialityRules": [
+        "Rule 4.1 (Non-Circumvention): Partner agrees not to bypass Developer or refer introduced clients to alternative software developers without express written consent.",
+        "Rule 4.2 (Codebase & IP Ownership): All codebase assets, databases, and intellectual property remain the property of Developer until 100% of project contract fees are paid by Client.",
+        "Rule 4.3 (Confidentiality & Non-Disclosure): Both parties agree to keep project quotes, client contact information, and internal commercial terms strictly confidential."
+      ]
+    },
+    "termsAndConditions": [
+      "1. Payment Milestone Structure: 50% Upfront Deposit required to initiate sprint architecture & development. 50% Final Balance due upon completion and prior to production domain cutover and IP handoff.",
+      "2. Scope Creep & Change Orders: Any feature, page, or integration requested after signing not listed in the agreed scope will be classified as a formal Change Order and quoted separately.",
+      "3. Intellectual Property (IP) Transfer: 100% of custom codebase, design tokens, and database schemas transfer irrevocably to the client upon receipt of 100% cleared contract funds.",
+      "4. Third-Party Billing & Upstream Infrastructure: Client maintains direct ownership of hosting (Vercel), database (Supabase), and model APIs (OpenAI, Anthropic, Gemini, Groq). Developer is not liable for upstream cloud/LLM provider outages, rate limits, or platform pricing changes.",
+      "5. AI Quality & Hallucination Disclaimer: Generative AI and vector search outputs are probabilistic by nature. While best-practice hybrid retrieval, prompt guardrails, and validation tests are implemented, Developer does not guarantee zero AI hallucinations or model errors.",
+      "6. Project Dormancy & Abandonment: If client feedback, required assets, or approvals stall for more than 30 consecutive calendar days without written extension, the project is deemed dormant; the upfront deposit is forfeited to compensate allocated engineering bandwidth, and resuming requires a restaging fee.",
+      "7. Limitation of Liability: To the maximum extent permitted by applicable law, Developer's total cumulative liability arising out of or related to this engagement is strictly capped at the total fees actually paid by Client under this specific SOW. Developer is not liable for indirect, incidental, or lost-profit damages.",
+      "8. Governing Law & Jurisdiction: This agreement is governed by the laws of India. Any unresolved dispute is subject to amicable mediation, followed if necessary by binding arbitration or the exclusive territorial jurisdiction of the competent courts in New Delhi, India."
+    ]
+  },
+  "summary": {
+    "ai": "Forward Deployed AI Engineer & Systems Architect specializing in production RAG architecture, PostgreSQL RLS multi-tenancy, ColBERT late-interaction reranking, unsupervised ML anomaly detection, and automated Linux blue/green deployment pipelines—taking complex AI systems from architecture to deployed software.",
+    "general": "Forward Deployed Engineer & Solutions Architect who designs, builds, and deploys high-ROI web platforms, cloud databases, and autonomous AI systems with zero agency overhead.",
+    "creative": "Product-minded engineer crafting accessible web interfaces, custom design systems, and interactive visual experiences using Framer Motion, CSS Modules, and dual-mode theme architecture (Azure & Noir).",
+    "fullstack": "Full-Stack Systems Engineer building type-safe platforms with Next.js 16, React 19, TypeScript, FastAPI, and Supabase PostgreSQL. Experienced in API design, database architecture, and production deployment automation."
+  },
+  "twitter": "https://x.com/3010prateek",
+  "website": "https://prateeq.in",
+  "linkedin": "https://linkedin.com/in/freshlimevodka",
+  "education": [
+    {
+      "degree": "Bachelor of Commerce",
+      "period": "2020",
+      "school": "Delhi University",
+      "location": "New Delhi, India"
+    }
+  ],
+  "instagram": "https://www.instagram.com/freshlimevodka",
+  "quotation": {
+    "dayRate": "$300",
+    "hourlyRate": "$40",
+    "scopeModel": "Fixed-Price Milestones (No hidden hourly charges)",
+    "deliverables": [
+      "AI Strategy & Architecture Audits (Custom 3-Page AI Blueprint)",
+      "Custom UI Design & Interactive Prototypes",
+      "Production-ready React & Next.js web applications",
+      "Supabase database engineering & security setups",
+      "Search Engine Optimization (SEO) & Web Telemetry setup",
+      "30 days of post-launch support & handoff documentation"
+    ],
+    "paymentTerms": "50% upfront deposit to initiate development, 50% upon final project delivery.",
+    "warrantyModel": "Included 30-Day Post-Launch Support & Warranty",
+    "deliverySprint": "1 to 3 Weeks Turnaround Sprint"
+  },
+  "experience": [
+    {
+      "id": "lead-systems-architect-retriever",
+      "role": "Lead Systems Architect — Retriever (Cognitive RAG Platform)",
+      "company": "Self-Hosted Enterprise RAG Infrastructure • rag.prateeq.in",
+      "location": "Remote / India",
+      "period": "2024 - Present",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "ColBERT",
+        "Scikit-Learn",
+        "Celery",
+        "Redis",
+        "Ollama",
+        "Linux",
+        "CI/CD",
+        "Docker"
+      ],
+      "bullets": [
+        {
+          "ai": "Architected Retriever (rag.prateeq.in), an enterprise multi-tenant cognitive RAG platform with PostgreSQL Row-Level Security (RLS) contexts, isolating customer documents and vector spaces at the database engine layer.",
+          "fullstack": "Architected high-performance FastAPI backends on OCI VPS with Supabase Row-Level Security (RLS), custom SQL RPC aggregations, and Nginx reverse proxies.",
+          "general": "Designed and deployed Retriever (rag.prateeq.in), an enterprise vector search platform with grounded citation downloads, feedback telemetry, and dynamic pricing.",
+          "creative": "Engineered interactive workspace interfaces including an RAG Lab sandbox with SSE real-time streaming, parameter sliders, and dual-theme state propagation."
+        },
+        {
+          "ai": "Engineered token-level late-interaction ColBERT MaxSim reranking operator and corpus-frequency scaled BM25 reranker over PostgreSQL full-text search, solving exact code symbol, error-trace, and technical identifier retrieval.",
+          "fullstack": "Implemented hybrid search merging dense HNSW vectors and BM25 sparse hits with Reciprocal Rank Fusion (RRF) and Cross-Encoder reranking pipelines.",
+          "general": "Integrated hybrid dense-sparse vector search and ColBERT reranking, improving retrieval precision for complex enterprise technical documentation.",
+          "creative": "Built interactive 3D vector space explorer and cluster visualizations in Next.js using Three.js and WebGL canvas projections."
+        },
+        {
+          "ai": "Built an unsupervised Scikit-Learn Isolation Forest telemetry sentinel scoring 6D inference feature vectors (Shannon prompt entropy, request velocity, token asymmetry, P99 latency variance), automatically quarantining abusive API keys.",
+          "fullstack": "Implemented real-time inference telemetry pipelines, Prometheus metrics, structured structlog logging, and sliding-window Redis rate limiters.",
+          "general": "Engineered automated security sentinels protecting multi-tenant API quotas against scraping, prompt extraction, and denial-of-wallet attacks.",
+          "creative": "Designed live telemetry indicators and status badges with Design System 2.0 dual-theme token styling and Framer Motion micro-interactions."
+        },
+        {
+          "ai": "Automated zero-downtime Blue/Green release deployment pipeline on Oracle Cloud VPS featuring atomic symlink swapping, automated database snapshots, Alembic migrations, and 120s health probe rollback gates.",
+          "fullstack": "Enforced strict Hexagonal Architecture boundaries and robust CI/CD pipelines backed by 617 automated unit and integration tests passing in GitHub Actions.",
+          "general": "Automated continuous delivery pipelines ensuring zero-downtime releases, automated database migrations, and instant health-gate rollbacks.",
+          "creative": "Maintained strict architecture conformance and design system parity across all web portals and administration cockpits."
+        }
+      ]
+    },
+    {
+      "id": "forward-deployed-engineer-consultant",
+      "role": "Forward Deployed AI Engineer & Solutions Consultant",
+      "company": "Independent Client Engagements • prateeq.in",
+      "location": "Remote / India",
+      "period": "2023 - Present",
+      "tags": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Python",
+        "Supabase",
+        "Gemini Vision",
+        "Razorpay",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      "bullets": [
+        {
+          "ai": "Architected an interactive CPQ scoping engine (prateeq.in/scoping) converting client intents into deterministic price estimates, dynamic architecture topologies, and instant PDF SOW contracts with Razorpay deposit verification.",
+          "fullstack": "Engineered type-safe web application shells using Next.js 16 App Router, React 19, TypeScript, and server-side caching (unstable_cache) with Supabase PostgreSQL database architecture.",
+          "general": "End-to-end technical ownership: Scoped, architected, and shipped responsive web platforms, AI tools, and commercial utilities from concept to production Vercel deployment.",
+          "creative": "Built custom pop-art (Azure) and cyber-noir design systems featuring hand-drawn SVG skyline backdrop layers, fluid micro-interactions, and accessible UI controls."
+        },
+        {
+          "ai": "Engineered multimodal document extraction pipelines using Google Gemini Vision OCR and regex parsers to transform complex unstructured invoices, contracts, and PDFs into normalized PostgreSQL schemas.",
+          "fullstack": "Implemented secure authentication and commerce flows with Google OAuth 2.0 PKCE, session verification cookies, and automated Razorpay invoice webhook listeners.",
+          "general": "Built automated client discovery and onboarding workflows, cutting technical discovery cycle time from weeks to single interactive sessions.",
+          "creative": "Built dynamic client-side PDF generation engines with React-PDF, supporting automated brand styling, custom typography registration, and responsive invoice ledgers."
+        },
+        {
+          "ai": "Built automated Python content synchronization tooling (scripts/synchronizer.py) integrating Supabase REST APIs, GitHub CI/CD cache revalidation webhooks, and atomic JSON offline fallbacks.",
+          "fullstack": "Engineered automated Python content synchronization pipelines using Streamlit, GitHub REST API integration, and atomic JSON fallback handlers for resilient offline state.",
+          "general": "Optimized Core Web Vitals and user interface performance, delivering sub-second page loads and 60fps interaction using Lenis smooth scroll and hardware-accelerated motion.",
+          "creative": "Designed responsive visual layouts with Framer Motion layout animations, portal-isolated modals, and touch gesture scroll controllers."
+        }
+      ]
+    }
+  ],
+  "lastSynced": {
+    "timestamp": "2026-08-29T05:26:51.035789",
+    "status": "success",
+    "summary": "Published blog post: Architecting a Hybrid Cloud RAG Engine on OCI & Edge"
+  },
+  "quotation_india": {
+    "dayRate": "₹20,000",
+    "hourlyRate": "₹3,000",
+    "scopeModel": "Fixed-Price Milestones (No hidden hourly charges)",
+    "deliverables": [
+      "AI Strategy & Architecture Audits (Custom 3-Page AI Blueprint)",
+      "Custom UI Design & Interactive Prototypes",
+      "Production-ready React & Next.js web applications",
+      "Supabase database engineering & security setups",
+      "Search Engine Optimization (SEO) & Web Telemetry setup",
+      "30 days of post-launch support & handoff documentation"
+    ],
+    "paymentTerms": "50% upfront deposit to initiate development, 50% upon final project delivery.",
+    "warrantyModel": "Included 30-Day Post-Launch Support & Warranty",
+    "deliverySprint": "1 to 3 Weeks Turnaround Sprint"
+  },
+  "pager": {
+    "active": true,
+    "messages": [
+      {
+        "id": "ch_home",
+        "freq": "900.1MHz",
+        "sender": "RADAR // DEV-CORE",
+        "senderBiz": "RADAR // BIZ-EXEC",
+        "text": "DEV CORE: Zero synthetic toys. Zero bloated LangChain wrappers. Hexagonal FastAPI & pgvector running live code. Scroll down to inspect stack.",
+        "textBiz": "EXECUTIVE WIRE: Direct technical partnership with zero agency overhead. 1 to 3 week sprints, fixed milestones & 30-day warranty. Let's build."
+      },
+      {
+        "id": "ch_about",
+        "freq": "908.4MHz",
+        "sender": "RADAR // DOSSIER",
+        "senderBiz": "RADAR // VALUE-PROP",
+        "text": "Prateek's dossier: Forward deployed AI engineering & production architectures. Zero corporate fluff, strictly battle-tested systems.",
+        "textBiz": "Strategic Partner: Turning complex business roadmaps into reliable web apps & AI tools. Fast execution, direct communication."
+      },
+      {
+        "id": "ch_capabilities",
+        "freq": "916.2MHz",
+        "sender": "RADAR // TOPOLOGY",
+        "senderBiz": "RADAR // CAPABILITIES",
+        "text": "Dual Persona Engine: Toggle AZURE (editorial print) / NOIR (cyberpunk terminal) up top. Both maintain 100% design system contrast parity.",
+        "textBiz": "Core Capabilities: Custom web applications, multimodal AI pipelines, and internal ops automation designed for measurable business ROI."
+      },
+      {
+        "id": "ch_deployments",
+        "freq": "924.0MHz",
+        "sender": "RADAR // PROJECTS",
+        "senderBiz": "RADAR // CASE-STUDIES",
+        "text": "Spotlight: Retriever. Replaced LangChain + Pinecone with hexagonal FastAPI & PostgreSQL pgvector on bare-metal Oracle VPS. Zero token leak.",
+        "textBiz": "Production Case Studies: Real revenue-generating platforms & AI engines delivered on-time. Click any card to inspect deployment metrics."
+      },
+      {
+        "id": "ch_resume",
+        "freq": "931.8MHz",
+        "sender": "RADAR // DOSSIER-CV",
+        "senderBiz": "RADAR // GUARANTEES",
+        "text": "Engineering Dossier: Full CV & system design certifications. Instant PDF download available in the section header.",
+        "textBiz": "Commercials & Guarantees: Fixed-price milestone pricing, transparent deliverables, and 30-day post-launch warranty included."
+      },
+      {
+        "id": "ch_playground",
+        "freq": "942.5MHz",
+        "sender": "RADAR // PLAYGROUND",
+        "senderBiz": "RADAR // INNOVATION",
+        "text": "Interactive Sandbox: Micro-SaaS prototypes, retro arcade games, and pathfinding algorithms. 100% playable in-browser.",
+        "textBiz": "Innovation Showcase: Interactive prototypes and working proof-of-concepts demonstrating rapid feature delivery."
+      },
+      {
+        "id": "ch_blog",
+        "freq": "948.3MHz",
+        "sender": "RADAR // DEV-LOGS",
+        "senderBiz": "RADAR // INSIGHTS",
+        "text": "Deep-dive engineering post-mortems and architecture essays. Production lessons learned the hard way in high-stakes environments.",
+        "textBiz": "Executive Insights: Practical essays on deploying AI tools that actually save money, prevent lock-in, and scale cleanly."
+      },
+      {
+        "id": "ch_contact",
+        "freq": "955.0MHz",
+        "sender": "RADAR // COMMS WIRE",
+        "senderBiz": "RADAR // ADVISORY",
+        "text": "Terminal Comms: Ping prateeqsharma@gmail.com directly or launch /terminal to inspect system diagnostics. Response time: < 4 hours.",
+        "textBiz": "Direct Wire: Have an upcoming project or product sprint? Email prateeqsharma@gmail.com for instant scoping & quote consultation."
+      }
+    ]
+  }
+}
