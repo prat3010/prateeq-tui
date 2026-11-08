@@ -1,0 +1,36 @@
+[Unit]
+Description=Prateek Sharma Sovereign TUI & Public SSH Daemon
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=prateeq-tui
+Group=prateeq-tui
+WorkingDirectory=/opt/prateeq-tui
+ExecStart=/opt/prateeq-tui/prateeq-tui --serve --port 2200 --host 0.0.0.0
+Restart=always
+RestartSec=5s
+
+# Hardened Security & Isolation
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+MemoryMax=50M
+MemoryHigh=35M
+LimitNOFILE=65535
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=prateeq-tui
+
+[Install]
+WantedBy=multi-user.target
