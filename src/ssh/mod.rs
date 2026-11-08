@@ -4,6 +4,7 @@ pub mod handler;
 pub mod server;
 
 use std::sync::Arc;
+use russh::server::Server;
 use russh_keys::key::KeyPair;
 pub use handler::ClientHandler;
 pub use server::TuiServer;
@@ -19,13 +20,13 @@ pub async fn run_ssh_server(host: &str, port: u16) -> anyhow::Result<()> {
     let key = KeyPair::generate_ed25519().expect("Failed to generate Ed25519 host key");
     config.keys.push(key.clone());
 
-    let server = TuiServer {
+    let mut server = TuiServer {
         key: Arc::new(key),
     };
 
     let bind_addr = format!("{}:{}", host, port);
     tracing::info!("Listening for public SSH connections at ssh://{}", bind_addr);
-    russh::server::run(Arc::new(config), &bind_addr, server).await?;
+    server.run_on_address(Arc::new(config), (host, port)).await?;
 
     Ok(())
 }

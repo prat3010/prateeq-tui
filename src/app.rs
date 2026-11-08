@@ -58,6 +58,7 @@ pub struct App {
     pub chat_input: String,
     pub streaming_response: String,
     pub is_streaming_ai: bool,
+    pub pending_ai_query: Option<String>,
 
     // Snake Arcade
     pub snake_game: SnakeGame,
@@ -84,6 +85,7 @@ impl App {
             chat_input: String::new(),
             streaming_response: String::new(),
             is_streaming_ai: false,
+            pending_ai_query: None,
             snake_game: SnakeGame::new(20, 15),
             leaderboard: Vec::new(),
         }
@@ -174,9 +176,11 @@ impl App {
                         self.chat_input.clear();
                         self.chat_messages.push(ChatMessage {
                             role: "user".to_string(),
-                            content: query,
+                            content: query.clone(),
                         });
-                        // In a full run, spawns async SSE task
+                        self.pending_ai_query = Some(query);
+                        self.is_streaming_ai = true;
+                        self.streaming_response.clear();
                     }
                 }
                 KeyCode::Backspace => {
@@ -210,6 +214,29 @@ impl App {
                 _ => {}
             },
         }
+    }
+
+    pub fn append_ai_delta(&mut self, delta: &str) {
+        self.streaming_response.push_str(delta);
+    }
+
+    pub fn finish_ai_stream(&mut self) {
+        if !self.streaming_response.is_empty() {
+            self.chat_messages.push(ChatMessage {
+                role: "assistant".to_string(),
+                content: std::mem::take(&mut self.streaming_response),
+            });
+        }
+        self.is_streaming_ai = false;
+    }
+
+    pub fn set_ai_error(&mut self, error: &str) {
+        self.chat_messages.push(ChatMessage {
+            role: "assistant".to_string(),
+            content: format!("⚠️ {}", error),
+        });
+        self.streaming_response.clear();
+        self.is_streaming_ai = false;
     }
 
     pub fn tick(&mut self) {

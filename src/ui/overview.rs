@@ -8,6 +8,7 @@ use ratatui::{
     Frame,
 };
 use crate::app::App;
+use crate::ui::projects::osc8_link;
 
 pub fn render_overview(f: &mut Frame, app: &App, area: Rect) {
     let chunks = Layout::default()
@@ -20,6 +21,12 @@ pub fn render_overview(f: &mut Frame, app: &App, area: Rect) {
 
     // Left: Bio & Philosophy
     let profile = &app.profile;
+    let web_url = profile.website.as_deref().unwrap_or("https://prateeq.in");
+    let gh_url = profile.github.as_deref().unwrap_or("https://github.com/prat3010");
+    let li_url = profile.linkedin.as_deref().unwrap_or("https://linkedin.com/in/freshlimevodka");
+    let email_addr = profile.email.as_deref().unwrap_or("prateeqsharma@gmail.com");
+    let mailto_url = format!("mailto:{}", email_addr);
+
     let bio_text = vec![
         Line::from(vec![
             Span::styled(
@@ -50,23 +57,23 @@ pub fn render_overview(f: &mut Frame, app: &App, area: Rect) {
         ]),
         Line::from(""),
         Line::from(vec![
-            Span::styled("CONNECT & VERIFY:", Style::default().fg(app.theme.text).add_modifier(Modifier::BOLD)),
+            Span::styled("CONNECT & VERIFY (OSC 8 Hyperlinks):", Style::default().fg(app.theme.text).add_modifier(Modifier::BOLD)),
         ]),
         Line::from(vec![
             Span::styled("• Web:      ", Style::default().fg(app.theme.text_muted)),
-            Span::styled("https://prateeq.in", Style::default().fg(app.theme.accent_secondary)),
+            Span::styled(osc8_link(web_url, web_url), Style::default().fg(app.theme.accent_secondary).add_modifier(Modifier::UNDERLINED)),
         ]),
         Line::from(vec![
             Span::styled("• GitHub:   ", Style::default().fg(app.theme.text_muted)),
-            Span::styled("https://github.com/prat3010", Style::default().fg(app.theme.accent_secondary)),
+            Span::styled(osc8_link(gh_url, gh_url), Style::default().fg(app.theme.accent_secondary).add_modifier(Modifier::UNDERLINED)),
         ]),
         Line::from(vec![
             Span::styled("• LinkedIn: ", Style::default().fg(app.theme.text_muted)),
-            Span::styled("https://linkedin.com/in/prat3010", Style::default().fg(app.theme.accent_secondary)),
+            Span::styled(osc8_link(li_url, li_url), Style::default().fg(app.theme.accent_secondary).add_modifier(Modifier::UNDERLINED)),
         ]),
         Line::from(vec![
             Span::styled("• Email:    ", Style::default().fg(app.theme.text_muted)),
-            Span::styled("prateeqsharma@gmail.com", Style::default().fg(app.theme.accent_primary)),
+            Span::styled(osc8_link(&mailto_url, email_addr), Style::default().fg(app.theme.accent_primary).add_modifier(Modifier::UNDERLINED)),
         ]),
     ];
 

@@ -69,6 +69,21 @@ pub fn render_projects(f: &mut Frame, app: &App, area: Rect) {
             Line::from(""),
         ];
 
+        if let Some(role) = &selected.system_role {
+            detail_lines.push(Line::from(vec![
+                Span::styled("SYSTEM ROLE: ", Style::default().fg(app.theme.text_muted)),
+                Span::styled(role.as_str(), Style::default().fg(app.theme.accent_secondary)),
+            ]));
+        }
+
+        if let Some(badge) = &selected.telemetry_badge {
+            detail_lines.push(Line::from(vec![
+                Span::styled("STATUS: ", Style::default().fg(app.theme.text_muted)),
+                Span::styled(badge.as_str(), Style::default().fg(app.theme.accent_warning).add_modifier(Modifier::BOLD)),
+            ]));
+            detail_lines.push(Line::from(""));
+        }
+
         if let Some(desc) = &selected.description {
             detail_lines.push(Line::from(vec![
                 Span::styled("OVERVIEW:", Style::default().fg(app.theme.text).add_modifier(Modifier::BOLD)),
@@ -110,20 +125,27 @@ pub fn render_projects(f: &mut Frame, app: &App, area: Rect) {
         }
 
         detail_lines.push(Line::from(vec![
-            Span::styled("LINKS (Clickable in modern terminals):", Style::default().fg(app.theme.text).add_modifier(Modifier::BOLD)),
+            Span::styled("LINKS (Clickable OSC 8 hyperlinks):", Style::default().fg(app.theme.text).add_modifier(Modifier::BOLD)),
         ]));
 
         if let Some(gh) = &selected.github_url {
+            let formatted_link = osc8_link(gh, gh);
             detail_lines.push(Line::from(vec![
                 Span::styled("• GitHub: ", Style::default().fg(app.theme.text_muted)),
-                Span::styled(gh.as_str(), Style::default().fg(app.theme.accent_primary)),
+                Span::styled(formatted_link, Style::default().fg(app.theme.accent_primary).add_modifier(Modifier::UNDERLINED)),
             ]));
         }
 
         if let Some(live) = &selected.live_url {
+            let canonical_url = if live.starts_with('/') {
+                format!("https://prateeq.in{}", live)
+            } else {
+                live.clone()
+            };
+            let formatted_link = osc8_link(&canonical_url, &canonical_url);
             detail_lines.push(Line::from(vec![
                 Span::styled("• Live:   ", Style::default().fg(app.theme.text_muted)),
-                Span::styled(live.as_str(), Style::default().fg(app.theme.accent_secondary)),
+                Span::styled(formatted_link, Style::default().fg(app.theme.accent_secondary).add_modifier(Modifier::UNDERLINED)),
             ]));
         }
 
@@ -137,5 +159,16 @@ pub fn render_projects(f: &mut Frame, app: &App, area: Rect) {
             )
             .wrap(Wrap { trim: true });
         f.render_widget(detail_widget, chunks[1]);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_osc8_link_formatting() {
+        let link = osc8_link("https://prateeq.in", "Website");
+        assert_eq!(link, "\x1b]8;;https://prateeq.in\x1b\\Website\x1b]8;;\x1b\\");
     }
 }

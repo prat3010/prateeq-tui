@@ -90,7 +90,10 @@ impl SnakeGame {
     }
 
     pub fn change_direction(&mut self, dir: Direction) {
-        if self.status == GameStatus::Playing && !self.direction.is_opposite(dir) {
+        if self.status == GameStatus::Playing
+            && !self.direction.is_opposite(dir)
+            && !self.next_direction.is_opposite(dir)
+        {
             self.next_direction = dir;
         }
     }
@@ -115,8 +118,15 @@ impl SnakeGame {
             return;
         }
 
-        // Check self collision
-        if self.body.contains(&new_head) {
+        // Check self collision (ignoring tail tip if not eating)
+        let is_eating = new_head == self.food;
+        let collision_body = if is_eating {
+            &self.body[..]
+        } else {
+            &self.body[..self.body.len() - 1]
+        };
+
+        if collision_body.contains(&new_head) {
             self.status = GameStatus::GameOver;
             return;
         }
@@ -125,7 +135,7 @@ impl SnakeGame {
         self.body.insert(0, new_head);
 
         // Check food collision
-        if new_head == self.food {
+        if is_eating {
             self.score += 10;
             self.spawn_food();
         } else {
@@ -134,15 +144,36 @@ impl SnakeGame {
     }
 
     pub fn spawn_food(&mut self) {
+        if self.width <= 0 || self.height <= 0 {
+            return;
+        }
+        let total_cells = (self.width as usize) * (self.height as usize);
+        if self.body.len() >= total_cells {
+            // Board is completely full
+            return;
+        }
+
         let mut rng = rand::thread_rng();
-        loop {
+        // Try random sampling up to 100 times
+        for _ in 0..100 {
             let candidate = Position {
                 x: rng.gen_range(0..self.width),
                 y: rng.gen_range(0..self.height),
             };
             if !self.body.contains(&candidate) {
                 self.food = candidate;
-                break;
+                return;
+            }
+        }
+
+        // Deterministic fallback: find first unoccupied cell
+        for y in 0..self.height {
+            for x in 0..self.width {
+                let candidate = Position { x, y };
+                if !self.body.contains(&candidate) {
+                    self.food = candidate;
+                    return;
+                }
             }
         }
     }
@@ -160,5 +191,71 @@ impl SnakeGame {
         self.score = 0;
         self.status = GameStatus::Playing;
         self.spawn_food();
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_snake_initialization() {
+        let game = SnakeGame::new(20, 15);
+        assert_eq!(game.width, 20);
+        assert_eq!(game.height, 15);
+        assert_eq!(game.body.len(), 3);
+        assert_eq!(game.score, 0);
+        assert_eq!(game.status, GameStatus::NotStarted);
+        assert_eq!(game.direction, Direction::Right);
+    }
+
+    #[test]
+    fn test_snake_movement_on_tick() {
+        let mut game = SnakeGame::new(20, 15);
+        game.start();
+        assert_eq!(game.status, GameStatus::Playing);
+
+        let initial_head = game.body[0];
+        game.tick();
+        let new_head = game.body[0];
+        assert_eq!(new_head.x, initial_head.x + 1);
+        assert_eq!(new_head.y, initial_head.y);
+    }
+
+    #[test]
+    fn test_opposite_direction_rejection() {
+        let mut game = SnakeGame::new(20, 15);
+        game.start();
+        assert_eq!(game.direction, Direction::Right);
+
+        game.change_direction(Direction::Left);
+        assert_eq!(game.next_direction, Direction::Right, "Cannot reverse into self");
+
+        game.change_direction(Direction::Up);
+        assert_eq!(game.next_direction, Direction::Up, "Can turn perpendicular");
+    }
+
+    #[test]
+    fn test_wall_collision() {
+        let mut game = SnakeGame::new(10, 10);
+        game.start();
+        // Head is at x=5. Drive right until hitting wall at x=10
+        for _ in 0..6 {
+            game.tick();
+        }
+        assert_eq!(game.status, GameStatus::GameOver);
+    }
+
+    #[test]
+    fn test_food_eating_and_growth() {
+        let mut game = SnakeGame::new(20, 15);
+        game.start();
+        // Manually position food right in front of snake
+        let head = game.body[0];
+        game.food = Position { x: head.x + 1, y: head.y };
+
+        game.tick();
+        assert_eq!(game.score, 10);
+        assert_eq!(game.body.len(), 4, "Snake must grow after eating food");
     }
 }

@@ -91,8 +91,29 @@ async fn run_local_tui() -> anyhow::Result<()> {
         app.leaderboard = lb.leaderboard;
     }
 
+    // Channel for AI streaming events
+    let (chat_tx, mut chat_rx) = tokio::sync::mpsc::channel::<api::ChatStreamEvent>(64);
+
     // Main event and render loop
     loop {
+        // Drain incoming streaming AI events
+        while let Ok(event) = chat_rx.try_recv() {
+            match event {
+                api::ChatStreamEvent::Delta(delta) => app.append_ai_delta(&delta),
+                api::ChatStreamEvent::Done => app.finish_ai_stream(),
+                api::ChatStreamEvent::Error(err) => app.set_ai_error(&err),
+            }
+        }
+
+        // Spawn async SSE streaming task if user submitted a prompt
+        if let Some(user_query) = app.pending_ai_query.take() {
+            let tx = chat_tx.clone();
+            let history = app.chat_messages.clone();
+            tokio::spawn(async move {
+                api::stream_ai_chat(user_query, history, tx).await;
+            });
+        }
+
         terminal.draw(|f| ui::render(f, &app))?;
 
         let timeout = tick_rate

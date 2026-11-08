@@ -3,10 +3,9 @@
 use std::net::SocketAddr;
 use async_trait::async_trait;
 use russh::{
-    server::{Auth, Handler, Session},
-    Channel, ChannelId, CryptoVec,
+    server::{Auth, Handler, Msg, Session},
+    Channel, ChannelId, Pty,
 };
-use russh_keys::key::PublicKey;
 
 pub struct ClientHandler {
     pub peer_addr: Option<SocketAddr>,
@@ -33,10 +32,6 @@ impl Handler for ClientHandler {
         Ok(Auth::Accept)
     }
 
-    async fn auth_publickey(&mut self, _user: &str, _public_key: &PublicKey) -> Result<Auth, Self::Error> {
-        Ok(Auth::Accept)
-    }
-
     async fn auth_password(&mut self, _user: &str, _password: &str) -> Result<Auth, Self::Error> {
         Ok(Auth::Accept)
     }
@@ -44,56 +39,72 @@ impl Handler for ClientHandler {
     // 2. Channel & PTY Allocation
     async fn channel_open_session(
         &mut self,
-        _channel: Channel<russh::server::Msg>,
+        _channel: Channel<Msg>,
         _session: &mut Session,
     ) -> Result<bool, Self::Error> {
         Ok(true)
     }
 
-    async fn channel_request(
+    async fn pty_request(
         &mut self,
         channel: ChannelId,
-        req: russh::ChannelRequest,
+        _term: &str,
+        col_width: u32,
+        row_height: u32,
+        _pix_width: u32,
+        _pix_height: u32,
+        _modes: &[(Pty, u32)],
         session: &mut Session,
     ) -> Result<(), Self::Error> {
-        match req {
-            russh::ChannelRequest::Pty {
-                term: _,
-                col_width,
-                row_height,
-                pix_width: _,
-                pix_height: _,
-                modes: _,
-            } => {
-                self.term_width = col_width;
-                self.term_height = row_height;
-                session.channel_success(channel)?;
-            }
-            russh::ChannelRequest::WindowChange {
-                col_width,
-                row_height,
-                pix_width: _,
-                pix_height: _,
-            } => {
-                self.term_width = col_width;
-                self.term_height = row_height;
-            }
-            russh::ChannelRequest::Shell => {
-                // Accept virtual shell request (which routes to Ratatui, never /bin/sh)
-                session.channel_success(channel)?;
-            }
-            russh::ChannelRequest::Exec { command } => {
-                tracing::warn!("Blocked arbitrary exec attempt: {:?}", command);
-                session.channel_failure(channel)?;
-            }
-            russh::ChannelRequest::Subsystem { name } => {
-                tracing::warn!("Blocked subsystem request: {:?}", name);
-                session.channel_failure(channel)?;
-            }
-            _ => {
-                session.channel_failure(channel)?;
-            }
-        }
+        self.term_width = col_width;
+        self.term_height = row_height;
+        session.channel_success(channel);
+        Ok(())
+    }
+
+    async fn window_change_request(
+        &mut self,
+        _channel: ChannelId,
+        col_width: u32,
+        row_height: u32,
+        _pix_width: u32,
+        _pix_height: u32,
+        _session: &mut Session,
+    ) -> Result<(), Self::Error> {
+        self.term_width = col_width;
+        self.term_height = row_height;
+        Ok(())
+    }
+
+    async fn shell_request(
+        &mut self,
+        channel: ChannelId,
+        session: &mut Session,
+    ) -> Result<(), Self::Error> {
+        // Accept virtual shell request (routes to in-memory Ratatui workspace, never a POSIX shell)
+        session.channel_success(channel);
+        Ok(())
+    }
+
+    async fn exec_request(
+        &mut self,
+        channel: ChannelId,
+        data: &[u8],
+        session: &mut Session,
+    ) -> Result<(), Self::Error> {
+        tracing::warn!("Blocked arbitrary exec attempt: {:?}", String::from_utf8_lossy(data));
+        session.channel_failure(channel);
+        Ok(())
+    }
+
+    async fn subsystem_request(
+        &mut self,
+        channel: ChannelId,
+        name: &str,
+        session: &mut Session,
+    ) -> Result<(), Self::Error> {
+        tracing::warn!("Blocked subsystem request: {:?}", name);
+        session.channel_failure(channel);
         Ok(())
     }
 
