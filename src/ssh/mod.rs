@@ -6,7 +6,6 @@ pub mod server;
 use std::sync::Arc;
 use russh::server::Server;
 use russh_keys::key::KeyPair;
-pub use handler::ClientHandler;
 pub use server::TuiServer;
 
 pub async fn run_ssh_server(host: &str, port: u16) -> anyhow::Result<()> {
@@ -20,8 +19,10 @@ pub async fn run_ssh_server(host: &str, port: u16) -> anyhow::Result<()> {
     let key = KeyPair::generate_ed25519().expect("Failed to generate Ed25519 host key");
     config.keys.push(key.clone());
 
+    let active_sessions = Arc::new(std::sync::atomic::AtomicUsize::new(0));
     let mut server = TuiServer {
         key: Arc::new(key),
+        active_sessions,
     };
 
     let bind_addr = format!("{}:{}", host, port);

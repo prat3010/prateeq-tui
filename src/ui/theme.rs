@@ -3,8 +3,11 @@
 use ratatui::style::{Color, Modifier, Style};
 
 pub struct Theme {
+    #[allow(dead_code)]
     pub bg: Color,
+    #[allow(dead_code)]
     pub surface: Color,
+    #[allow(dead_code)]
     pub surface_elevated: Color,
     pub border: Color,
     pub border_focus: Color,

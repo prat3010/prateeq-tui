@@ -3,8 +3,17 @@
 use serde::{Deserialize, Serialize};
 
 pub const EMBEDDED_PROJECTS_JSON: &str = include_str!("../../assets/projects.json");
+#[allow(dead_code)]
 pub const EMBEDDED_SKILLS_JSON: &str = include_str!("../../assets/skills.json");
 pub const EMBEDDED_PROFILE_JSON: &str = include_str!("../../assets/profile.json");
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ProjectMetric {
+    pub label: String,
+    pub value: String,
+    #[serde(default)]
+    pub description: Option<String>,
+}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ProjectItem {
@@ -18,7 +27,8 @@ pub struct ProjectItem {
     pub github_url: Option<String>,
     #[serde(default, alias = "liveUrl")]
     pub live_url: Option<String>,
-    pub metrics: Option<String>,
+    #[serde(default)]
+    pub metrics: Option<Vec<ProjectMetric>>,
     #[serde(default, alias = "architectureHighlights")]
     pub architectural_highlights: Option<Vec<String>>,
     #[serde(default, alias = "systemRole")]
@@ -28,6 +38,7 @@ pub struct ProjectItem {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
+#[allow(dead_code)]
 pub struct SkillItem {
     pub name: String,
     pub category: Option<String>,

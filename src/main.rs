@@ -7,11 +7,11 @@ mod game;
 mod ssh;
 mod ui;
 
-use std::io::{stdout, Stdout};
+use std::io::stdout;
 use std::time::Duration;
 use clap::Parser;
 use crossterm::{
-    event::{self, Event, KeyCode, KeyEventKind},
+    event::{self, Event, KeyEventKind},
     execute,
     terminal::{disable_raw_mode, enable_raw_mode, EnterAlternateScreen, LeaveAlternateScreen},
 };
@@ -83,6 +83,8 @@ async fn run_local_tui() -> anyhow::Result<()> {
     let (projects, is_offline) = api_client.fetch_projects().await;
     app.projects = projects;
     app.is_offline = is_offline;
+    let (profile, _) = api_client.fetch_profile().await;
+    app.profile = profile;
     app.latency_ms = api_client.check_latency().await;
 
     // Leaderboard fetch

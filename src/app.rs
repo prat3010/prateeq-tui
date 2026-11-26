@@ -245,3 +245,59 @@ impl App {
         }
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_active_tab_cycling() {
+        let mut tab = ActiveTab::Overview;
+        tab = tab.next();
+        assert_eq!(tab, ActiveTab::Projects);
+        tab = tab.next();
+        assert_eq!(tab, ActiveTab::Architecture);
+        tab = tab.next();
+        assert_eq!(tab, ActiveTab::AiTwin);
+        tab = tab.next();
+        assert_eq!(tab, ActiveTab::Arcade);
+        tab = tab.next();
+        assert_eq!(tab, ActiveTab::Help);
+        tab = tab.next();
+        assert_eq!(tab, ActiveTab::Overview);
+
+        tab = tab.prev();
+        assert_eq!(tab, ActiveTab::Help);
+    }
+
+    #[test]
+    fn test_app_key_navigation_and_quit() {
+        let mut app = App::new(false, None);
+        assert_eq!(app.active_tab, ActiveTab::Overview);
+
+        // Tab switches to Projects
+        app.handle_key(KeyEvent::new(KeyCode::Tab, KeyModifiers::NONE));
+        assert_eq!(app.active_tab, ActiveTab::Projects);
+
+        // '3' jumps to Architecture
+        app.handle_key(KeyEvent::new(KeyCode::Char('3'), KeyModifiers::NONE));
+        assert_eq!(app.active_tab, ActiveTab::Architecture);
+
+        // '?' toggles Help
+        app.handle_key(KeyEvent::new(KeyCode::Char('?'), KeyModifiers::NONE));
+        assert_eq!(app.active_tab, ActiveTab::Help);
+        app.handle_key(KeyEvent::new(KeyCode::Char('?'), KeyModifiers::NONE));
+        assert_eq!(app.active_tab, ActiveTab::Overview);
+
+        // 'q' quits from overview
+        assert!(!app.should_quit);
+        app.handle_key(KeyEvent::new(KeyCode::Char('q'), KeyModifiers::NONE));
+        assert!(app.should_quit);
+
+        // Ctrl+C quits from anywhere
+        let mut app2 = App::new(false, None);
+        assert!(!app2.should_quit);
+        app2.handle_key(KeyEvent::new(KeyCode::Char('c'), KeyModifiers::CONTROL));
+        assert!(app2.should_quit);
+    }
+}

@@ -93,11 +93,18 @@ pub fn render_projects(f: &mut Frame, app: &App, area: Rect) {
         }
 
         if let Some(metrics) = &selected.metrics {
-            detail_lines.push(Line::from(vec![
-                Span::styled("KEY METRICS: ", Style::default().fg(app.theme.accent_warning).add_modifier(Modifier::BOLD)),
-                Span::styled(metrics.as_str(), Style::default().fg(app.theme.text)),
-            ]));
-            detail_lines.push(Line::from(""));
+            if !metrics.is_empty() {
+                detail_lines.push(Line::from(vec![
+                    Span::styled("KEY METRICS: ", Style::default().fg(app.theme.accent_warning).add_modifier(Modifier::BOLD)),
+                ]));
+                for m in metrics {
+                    detail_lines.push(Line::from(vec![
+                        Span::styled(format!("  • {}: ", m.label), Style::default().fg(app.theme.text_muted)),
+                        Span::styled(&m.value, Style::default().fg(app.theme.text).add_modifier(Modifier::BOLD)),
+                    ]));
+                }
+                detail_lines.push(Line::from(""));
+            }
         }
 
         if let Some(stack) = &selected.tech_stack {

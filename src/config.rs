@@ -1,4 +1,5 @@
 //! Application configuration, endpoint URLs, and runtime limits.
+#![allow(dead_code)]
 
 pub const APP_NAME: &str = "prateeq-tui";
 pub const APP_VERSION: &str = env!("CARGO_PKG_VERSION");

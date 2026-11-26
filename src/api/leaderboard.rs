@@ -21,6 +21,7 @@ pub struct LeaderboardResponse {
 }
 
 #[derive(Debug, Serialize)]
+#[allow(dead_code)]
 struct SubmitScorePayload<'a> {
     player_name: &'a str,
     score: u32,
@@ -45,6 +46,7 @@ impl LeaderboardClient {
         res.json::<LeaderboardResponse>().await.ok()
     }
 
+    #[allow(dead_code)]
     pub async fn submit_score(&self, name: &str, score: u32) -> Option<LeaderboardResponse> {
         let payload = SubmitScorePayload {
             player_name: name,

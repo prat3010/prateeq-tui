@@ -7,5 +7,5 @@ pub mod offline;
 
 pub use chat::{stream_ai_chat, ChatMessage, ChatStreamEvent};
 pub use client::ApiClient;
-pub use leaderboard::{LeaderboardClient, LeaderboardEntry, LeaderboardResponse};
+pub use leaderboard::{LeaderboardClient, LeaderboardEntry};
 pub use offline::{ProfileData, ProjectItem};
