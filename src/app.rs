@@ -75,7 +75,7 @@ impl App {
             theme: Theme::default(),
             should_quit: false,
             is_offline,
-            latency_ms: Some(18),
+            latency_ms: None,
             is_ssh_session,
             client_ip,
             profile,

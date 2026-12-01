@@ -67,10 +67,21 @@ async fn main() -> anyhow::Result<()> {
 }
 
 /// Runs the interactive local TUI with crossterm raw mode and alternate screen.
+struct TerminalCleanupGuard;
+
+impl Drop for TerminalCleanupGuard {
+    fn drop(&mut self) {
+        let _ = disable_raw_mode();
+        let mut stdout = stdout();
+        let _ = execute!(stdout, LeaveAlternateScreen, crossterm::cursor::Show);
+    }
+}
+
 async fn run_local_tui() -> anyhow::Result<()> {
     enable_raw_mode()?;
     let mut stdout = stdout();
     execute!(stdout, EnterAlternateScreen)?;
+    let _guard = TerminalCleanupGuard;
     let backend = CrosstermBackend::new(stdout);
     let mut terminal = Terminal::new(backend)?;
 
@@ -78,26 +89,34 @@ async fn run_local_tui() -> anyhow::Result<()> {
     let mut last_tick = std::time::Instant::now();
     let tick_rate = Duration::from_millis(SNAKE_TICK_RATE_MS);
 
-    // Initial background data fetch
-    let api_client = api::ApiClient::new();
-    let (projects, is_offline) = api_client.fetch_projects().await;
-    app.projects = projects;
-    app.is_offline = is_offline;
-    let (profile, _) = api_client.fetch_profile().await;
-    app.profile = profile;
-    app.latency_ms = api_client.check_latency().await;
-
-    // Leaderboard fetch
-    let lb_client = api::LeaderboardClient::new();
-    if let Some(lb) = lb_client.fetch_leaderboard().await {
-        app.leaderboard = lb.leaderboard;
-    }
+    // Non-blocking concurrent initial data fetch
+    let (init_tx, mut init_rx) = tokio::sync::oneshot::channel();
+    tokio::spawn(async move {
+        let api_client = api::ApiClient::new();
+        let lb_client = api::LeaderboardClient::new();
+        let ((projects, is_offline), (profile, _), latency_ms, lb) = tokio::join!(
+            api_client.fetch_projects(),
+            api_client.fetch_profile(),
+            api_client.check_latency(),
+            lb_client.fetch_leaderboard(),
+        );
+        let _ = init_tx.send((projects, is_offline, profile, latency_ms, lb));
+    });
 
     // Channel for AI streaming events
     let (chat_tx, mut chat_rx) = tokio::sync::mpsc::channel::<api::ChatStreamEvent>(64);
 
     // Main event and render loop
     loop {
+        if let Ok((projects, is_offline, profile, latency_ms, lb)) = init_rx.try_recv() {
+            app.projects = projects;
+            app.is_offline = is_offline;
+            app.profile = profile;
+            app.latency_ms = latency_ms;
+            if let Some(lb) = lb {
+                app.leaderboard = lb.leaderboard;
+            }
+        }
         // Drain incoming streaming AI events
         while let Ok(event) = chat_rx.try_recv() {
             match event {

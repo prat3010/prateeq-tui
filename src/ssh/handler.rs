@@ -255,19 +255,19 @@ async fn run_virtual_session(
     let mut last_activity = std::time::Instant::now();
     let idle_timeout = Duration::from_secs(SESSION_IDLE_TIMEOUT_SECS);
 
-    // Initial background data fetch
-    let api_client = crate::api::ApiClient::new();
-    let (projects, is_offline) = api_client.fetch_projects().await;
-    app.projects = projects;
-    app.is_offline = is_offline;
-    let (profile, _) = api_client.fetch_profile().await;
-    app.profile = profile;
-    app.latency_ms = api_client.check_latency().await;
-
-    let lb_client = crate::api::LeaderboardClient::new();
-    if let Some(lb) = lb_client.fetch_leaderboard().await {
-        app.leaderboard = lb.leaderboard;
-    }
+    // Non-blocking concurrent initial data fetch
+    let (init_tx, mut init_rx) = tokio::sync::oneshot::channel();
+    tokio::spawn(async move {
+        let api_client = crate::api::ApiClient::new();
+        let lb_client = crate::api::LeaderboardClient::new();
+        let ((projects, is_offline), (profile, _), latency_ms, lb) = tokio::join!(
+            api_client.fetch_projects(),
+            api_client.fetch_profile(),
+            api_client.check_latency(),
+            lb_client.fetch_leaderboard(),
+        );
+        let _ = init_tx.send((projects, is_offline, profile, latency_ms, lb));
+    });
 
     // AI streaming channels
     let (chat_tx, mut chat_rx) = tokio::sync::mpsc::channel::<crate::api::ChatStreamEvent>(64);
@@ -298,6 +298,19 @@ async fn run_virtual_session(
                     flush_output(&mut handle, channel, &output_buf).await?;
                 }
 
+                // Apply initial network data when ready
+                let mut init_updated = false;
+                if let Ok((projects, is_offline, profile, latency_ms, lb)) = init_rx.try_recv() {
+                    app.projects = projects;
+                    app.is_offline = is_offline;
+                    app.profile = profile;
+                    app.latency_ms = latency_ms;
+                    if let Some(lb) = lb {
+                        app.leaderboard = lb.leaderboard;
+                    }
+                    init_updated = true;
+                }
+
                 // Drain AI streaming events
                 let mut ai_updated = false;
                 while let Ok(event) = chat_rx.try_recv() {
@@ -317,7 +330,7 @@ async fn run_virtual_session(
                     ticked = true;
                 }
 
-                if ticked || ai_updated {
+                if ticked || ai_updated || init_updated {
                     terminal.draw(|f| ui::render(f, &app))?;
                     flush_output(&mut handle, channel, &output_buf).await?;
                 }

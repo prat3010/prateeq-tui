@@ -71,6 +71,7 @@ pub async fn stream_ai_chat(
     }
 
     let mut stream = response.bytes_stream().eventsource();
+    let mut finished = false;
 
     while let Some(event_result) = stream.next().await {
         match event_result {
@@ -78,6 +79,7 @@ pub async fn stream_ai_chat(
                 let data = event.data.trim();
                 if data == "[DONE]" {
                     let _ = sender.send(ChatStreamEvent::Done).await;
+                    finished = true;
                     break;
                 }
                 if let Ok(parsed) = serde_json::from_str::<SseDelta>(data) {
@@ -86,13 +88,19 @@ pub async fn stream_ai_chat(
                     }
                     if let Some(err) = parsed.error {
                         let _ = sender.send(ChatStreamEvent::Error(err)).await;
+                        finished = true;
                     }
                 }
             }
             Err(e) => {
                 let _ = sender.send(ChatStreamEvent::Error(format!("Stream error: {}", e))).await;
+                finished = true;
                 break;
             }
         }
+    }
+
+    if !finished {
+        let _ = sender.send(ChatStreamEvent::Done).await;
     }
 }
